@@ -1,55 +1,174 @@
 .hero-gradient {
-    background: linear-gradient(135deg, #D94300 0%, #FF5700 48%, #B83200 100%);
+    background: radial-gradient(circle at 65% 45%, rgba(255, 87, 0, 0.14) 0%, rgba(14, 14, 18, 0.96) 50%, #07080C 100%);
     position: relative;
     overflow: hidden;
 }
 
+.cta-gradient {
+    background: radial-gradient(circle at 15% 50%, rgba(255, 145, 77, 0.35) 0%, transparent 50%),
+                linear-gradient(135deg, #E04800 0%, #FF5700 50%, #A82E00 100%);
+}
+
+/* Tech Grid + Interactive Spotlight for Hero */
+.hero-tech-grid {
+    background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+    background-size: 48px 48px;
+}
+
+.hero-spotlight {
+    background: radial-gradient(
+        620px circle at var(--mouse-x, 65%) var(--mouse-y, 45%),
+        rgba(255, 87, 0, 0.22),
+        rgba(255, 87, 0, 0.05) 38%,
+        transparent 70%
+    );
+    transition: opacity 0.3s ease;
+}
+
+/* Animated Light Beams */
+@keyframes beam-slide-x {
+    0% { transform: translateX(-100%); opacity: 0; }
+    15% { opacity: 0.85; }
+    85% { opacity: 0.85; }
+    100% { transform: translateX(220%); opacity: 0; }
+}
+
+@keyframes beam-slide-y {
+    0% { transform: translateY(-100%); opacity: 0; }
+    15% { opacity: 0.7; }
+    85% { opacity: 0.7; }
+    100% { transform: translateY(220%); opacity: 0; }
+}
+
+.beam-h {
+    position: absolute;
+    height: 1px;
+    width: 38%;
+    background: linear-gradient(90deg, transparent, #FF5700, #FF944D, transparent);
+    animation: beam-slide-x 7s linear infinite;
+}
+
+.beam-v {
+    position: absolute;
+    width: 1px;
+    height: 40%;
+    background: linear-gradient(180deg, transparent, #FF5700, #FF944D, transparent);
+    animation: beam-slide-y 9s linear infinite;
+}
+
+/* Flow SVG animated dash pulses (Option B) */
+@keyframes flow-dash {
+    to {
+        stroke-dashoffset: -48;
+    }
+}
+
+.flow-line-animated {
+    stroke-dasharray: 8 8;
+    animation: flow-dash 1.3s linear infinite;
+}
+
 .neural-pattern {
     background-image: radial-gradient(circle at 2px 2px, rgba(255, 255, 255, 0.14) 1px, transparent 0);
-    background-size: 40px 40px;
+    background-size: 36px 36px;
 }
 
-.glass-card {
-    background: rgba(255, 255, 255, 0.7);
-    backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 87, 0, 0.1);
-    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+.dark-grid-pattern {
+    background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    background-size: 48px 48px;
 }
 
-.glass-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 25px 50px -12px rgba(255, 87, 0, 0.22);
-    background: rgba(255, 255, 255, 0.92);
-    border-color: rgba(255, 87, 0, 0.4);
+/* Scroll Progress Energy Bar */
+#scroll-progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    width: 100%;
+    background: linear-gradient(90deg, #FF5700 0%, #FF8C32 60%, #FFD0A6 100%);
+    transform-origin: left center;
+    transform: scaleX(0);
+    z-index: 60;
+    pointer-events: none;
+    box-shadow: 0 0 12px rgba(255, 87, 0, 0.7);
+}
+
+/* Process line progressive draw */
+#process-progress-line {
+    transform-origin: left center;
+    transform: scaleX(0);
+}
+
+.process-step-card.is-step-active {
+    border-color: rgba(255, 87, 0, 0.55);
+    box-shadow: 0 16px 36px -14px rgba(255, 87, 0, 0.2);
+}
+
+.process-step-card.is-step-active .process-step-icon {
+    background-color: #FF5700;
+    color: #ffffff;
+}
+
+.process-step-card.is-step-active .process-step-icon span {
+    color: #ffffff;
+}
+
+/* 3D Tilt Card */
+.tilt-card {
+    transform-style: preserve-3d;
+    will-change: transform;
+    transition: transform 0.22s ease-out, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
 .angular-divider-bottom {
-    clip-path: polygon(0 0, 100% 0, 100% 88%, 0% 100%);
+    clip-path: polygon(0 0, 100% 0, 100% 93%, 0% 100%);
 }
 
 .angular-divider-top {
-    clip-path: polygon(0 10%, 100% 0, 100% 100%, 0% 100%);
+    clip-path: polygon(0 6%, 100% 0, 100% 100%, 0% 100%);
 }
 
 @media (max-width: 767px) {
     .angular-divider-bottom {
-        clip-path: polygon(0 0, 100% 0, 100% 94%, 0% 100%);
+        clip-path: polygon(0 0, 100% 0, 100% 96%, 0% 100%);
     }
     .angular-divider-top {
-        clip-path: polygon(0 4%, 100% 0, 100% 100%, 0% 100%);
+        clip-path: polygon(0 3%, 100% 0, 100% 100%, 0% 100%);
     }
 }
 
-/* Marquee Animation */
+/* Header scroll elevation */
+#site-header {
+    transition: background-color 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+#site-header.is-scrolled {
+    background-color: rgba(7, 8, 12, 0.96);
+    box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.65);
+    border-bottom-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Marquee Animation with soft edge fade */
 @keyframes marquee {
     0% { transform: translate3d(0, 0, 0); }
     100% { transform: translate3d(-50%, 0, 0); }
+}
+
+@keyframes marquee-reverse {
+    0% { transform: translate3d(-50%, 0, 0); }
+    100% { transform: translate3d(0, 0, 0); }
 }
 
 .marquee-container {
     overflow: hidden;
     white-space: nowrap;
     position: relative;
+    -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+    mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
 }
 
 .marquee-content {
@@ -57,35 +176,43 @@
     flex-direction: row;
     flex-wrap: nowrap;
     width: max-content;
-    animation: marquee 38s linear infinite;
+    animation: marquee 42s linear infinite;
+}
+
+.marquee-content-reverse {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    width: max-content;
+    animation: marquee-reverse 46s linear infinite;
 }
 
 @media (max-width: 767px) {
     .marquee-content {
-        animation-duration: 22s;
+        animation-duration: 28s;
+    }
+    .marquee-content-reverse {
+        animation-duration: 30s;
     }
 }
 
-.marquee-content:hover {
+.marquee-content:hover,
+.marquee-content-reverse:hover {
     animation-play-state: paused;
 }
 
 /* Depth and Subtle Hover Effects */
-.depth-1 {
-    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.1), 0 1px 1px rgba(0, 0, 0, 0.05);
-}
-
 .card-lift {
     transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
 .card-lift:hover {
-    transform: translateY(-8px);
+    transform: translateY(-6px);
 }
 
 @keyframes pulse-slow {
     0%, 100% { transform: scale(1); opacity: 0.12; }
-    50% { transform: scale(1.04); opacity: 0.2; }
+    50% { transform: scale(1.04); opacity: 0.18; }
 }
 
 .animate-pulse-slow {
@@ -97,6 +224,12 @@ a:focus-visible,
 button:focus-visible {
     outline: 2px solid #FF5700;
     outline-offset: 3px;
+}
+
+/* Smooth anchor scrolling with fixed header offset */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
 }
 
 /* Respect user motion preferences */
@@ -112,5 +245,70 @@ button:focus-visible {
 
     .marquee-content {
         animation: none !important;
+    }
+}
+
+/* OrionX Hero Architecture Hub - Animated SVG Energy Pulses */
+.hub-flow-line {
+    stroke-dasharray: 28 240;
+    stroke-dashoffset: 268;
+    animation: hubEnergyFlow 3.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    filter: drop-shadow(0 0 6px rgba(255, 87, 0, 0.85));
+}
+
+.hub-delay-1 { animation-delay: 0s; }
+.hub-delay-2 { animation-delay: 0.65s; }
+.hub-delay-3 { animation-delay: 1.25s; }
+.hub-delay-4 { animation-delay: 1.85s; }
+.hub-delay-5 { animation-delay: 2.45s; }
+
+@keyframes hubEnergyFlow {
+    0% {
+        stroke-dashoffset: 268;
+        opacity: 0;
+    }
+    15% {
+        opacity: 1;
+    }
+    80% {
+        opacity: 1;
+    }
+    100% {
+        stroke-dashoffset: 0;
+        opacity: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hub-flow-line {
+        animation: none;
+        stroke-dasharray: none;
+        opacity: 0.45;
+    }
+}
+
+/* Hero Monumental X Emblem Orbital Rings */
+.orion-orbit-slow {
+    animation: orionSpin 26s linear infinite;
+}
+
+.orion-orbit-reverse {
+    animation: orionSpinReverse 38s linear infinite;
+}
+
+@keyframes orionSpin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes orionSpinReverse {
+    from { transform: rotate(360deg); }
+    to { transform: rotate(0deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .orion-orbit-slow,
+    .orion-orbit-reverse {
+        animation: none;
     }
 }

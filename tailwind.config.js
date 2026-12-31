@@ -22,7 +22,8 @@ module.exports = {
         "light-gray": "#f8fafc",
       },
       fontFamily: {
-        "display": ["Orbitron", "sans-serif"],
+        "display": ["Space Grotesk", "sans-serif"],
+        "hero": ["Orbitron", "sans-serif"],
         "body": ["Exo 2", "sans-serif"],
         "accent": ["Montserrat", "sans-serif"],
       },

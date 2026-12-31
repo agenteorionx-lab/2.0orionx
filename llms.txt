@@ -1,0 +1,27 @@
+# OrionX® — Engenharia de Software, Agentes de IA e Landing Pages de Alta Conversão
+
+> A OrionX® (OrionX Brasil) é uma empresa brasileira de engenharia de software sob medida especializada no desenvolvimento de plataformas SaaS escaláveis, agentes autônomos de Inteligência Artificial (WhatsApp, telefonia por voz e atendimento omnichannel 24/7) e landing pages de alta conversão (CRO). Com mais de 8 anos de experiência em arquitetura backend e produto digital, atende empresas em todo o Brasil.
+
+## Páginas Principais
+- [Início — OrionX®](https://orionxbrasil.com/): Visão geral da empresa, soluções de engenharia de software, produtos SaaS validados, processo de trabalho, autoridade técnica e perguntas frequentes.
+- [Agentes Autônomos de IA e Automação](https://orionxbrasil.com/agentes-autonomos.html): Agentes de IA 24/7 para WhatsApp API oficial, Instagram, e-mail, chat e telefonia por voz (Asterisk/SIP), integrados a CRMs para qualificação de leads e agendamentos.
+- [Plataformas Escaláveis e SaaS Sob Medida](https://orionxbrasil.com/plataformas-escalaveis.html): Desenvolvimento de sistemas web, SaaS multi-tenant, ERPs, CRMs, APIs, dashboards gerenciais, checkouts recorrentes e integrações financeiras (Open Finance, ASAAS).
+- [Engenharia de Conversão e Landing Pages (CRO)](https://orionxbrasil.com/engenharia-de-conversao.html): Criação de landing pages e sites institucionais sob medida focados em velocidade extrema, design autoral, SEO e conversão de tráfego pago e orgânico.
+
+## Produtos SaaS Validados pela OrionX®
+- [LLC Talk](https://llctalk.app/): Central de atendimento omnichannel que unifica WhatsApp, Instagram, Messenger, chat do site e telefone na mesma tela, com equipe humana e agentes de IA trabalhando juntos, funil CRM e campanhas integradas.
+- [PeekFood](https://peekfood.app/): Plataforma completa para restaurantes e delivery com cardápio digital, PDV, integração iFood, emissão fiscal, roteirização de entregas e automação de pedidos.
+- [Agenda123](https://agenda123.com.br/): Sistema inteligente de agendamento online, gestão de horários, confirmações automáticas no WhatsApp, assinaturas e controle de clientes para negócios de serviços e clínicas.
+
+## Base de Conhecimento Completa
+- [Documentação Completa para IAs (llms-full.txt)](https://orionxbrasil.com/llms-full.txt): Detalhamento técnico de serviços, stack tecnológica, casos de uso, setores atendidos e FAQ completo da OrionX®.
+
+## Dados Oficiais e Contato
+- Razão / Marca: OrionX® (OrionX Brasil)
+- CNPJ: 58.241.893/0001-47
+- Site oficial: https://orionxbrasil.com/
+- E-mail: suporte@orionxbrasil.com
+- WhatsApp Principal (Comercial): +55 (69) 99319-0807 (https://wa.me/5569993190807)
+- WhatsApp Direto: +55 (11) 91500-9783 (https://wa.me/5511915009783)
+- Instagram: https://www.instagram.com/orionx_br/
+- Área de atuação: Todo o Brasil (atendimento remoto nacional)

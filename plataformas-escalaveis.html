@@ -1,32 +1,70 @@
 <!DOCTYPE html>
-<html class="dark" lang="pt-BR">
+<html class="light" lang="pt-BR">
 
 <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-E1JFV8035T"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-E1JFV8035T');
+    </script>
+
     <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-P5SG3RWQ');</script>
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            setTimeout(() => {
+                (function (w, d, s, l, i) {
+                    w[l] = w[l] || [];
+                    w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+                    var f = d.getElementsByTagName(s)[0],
+                        j = d.createElement(s),
+                        dl = l != 'dataLayer' ? '&l=' + l : '';
+                    j.async = true;
+                    j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+                    f.parentNode.insertBefore(j, f);
+                })(window, document, 'script', 'dataLayer', 'GTM-P5SG3RWQ');
+            }, 1000);
+        });
+    </script>
     <!-- End Google Tag Manager -->
+
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Plataformas SaaS e Sistemas Corporativos Sob Medida | OrionX</title>
-    <meta name="description" content="Desenvolvimento de plataformas SaaS, APIs escaláveis, CRMs e painéis administrativos sob medida com Node.js, TypeScript e infraestrutura de alta disponibilidade." />
-    <meta name="robots" content="index, follow" />
+    <title>Plataformas SaaS e Sistemas Corporativos Sob Medida | OrionX®</title>
+    <meta name="description"
+        content="Desenvolvimento de plataformas SaaS, sistemas corporativos sob medida, APIs escaláveis, ERPs, CRMs e painéis administrativos com Node.js, TypeScript e alta disponibilidade pela OrionX®." />
+    <meta name="keywords"
+        content="desenvolvimento de SaaS, software sob medida, fábrica de software, sistemas web escaláveis, ERP sob medida, CRM personalizado, APIs Node.js TypeScript, NestJS, Python, PostgreSQL, dashboard gerencial, checkout recorrente ASAAS, Open Finance, sistemas multi-tenant, OrionX" />
+    <meta name="author" content="OrionX® Engenharia de Software" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <link rel="canonical" href="https://orionxbrasil.com/plataformas-escalaveis.html" />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="alternate" hreflang="pt-BR" href="https://orionxbrasil.com/plataformas-escalaveis.html" />
+    <link rel="alternate" hreflang="x-default" href="https://orionxbrasil.com/plataformas-escalaveis.html" />
+    <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://orionxbrasil.com/llms.txt" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=3" />
     <meta name="theme-color" content="#FF5700" />
+
+    <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="pt_BR" />
-    <meta property="og:site_name" content="OrionX" />
+    <meta property="og:site_name" content="OrionX®" />
     <meta property="og:url" content="https://orionxbrasil.com/plataformas-escalaveis.html" />
-    <meta property="og:title" content="Plataformas SaaS e Sistemas Corporativos Sob Medida | OrionX" />
-    <meta property="og:description" content="Desenvolvimento de plataformas SaaS, APIs escaláveis, CRMs e painéis administrativos sob medida com Node.js, TypeScript e infraestrutura de alta disponibilidade." />
-    <meta property="og:image" content="https://orionxbrasil.com/imagens/OrionX_Logotipo%20principal%20laranja%20(1).png" />
+    <meta property="og:title" content="Plataformas SaaS e Sistemas Corporativos Sob Medida | OrionX®" />
+    <meta property="og:description"
+        content="Desenvolvimento de plataformas SaaS, APIs escaláveis, CRMs e painéis administrativos sob medida com Node.js, TypeScript e infraestrutura de alta disponibilidade." />
+    <meta property="og:image" content="https://orionxbrasil.com/imagens/OrionX_Logotipo_laranja_R.png" />
+
+    <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Plataformas SaaS e Sistemas Corporativos Sob Medida | OrionX" />
-    <meta name="twitter:description" content="Desenvolvimento de plataformas SaaS, APIs escaláveis, CRMs e painéis administrativos sob medida com Node.js, TypeScript e infraestrutura de alta disponibilidade." />
+    <meta name="twitter:title" content="Plataformas SaaS e Sistemas Corporativos Sob Medida | OrionX®" />
+    <meta name="twitter:description"
+        content="Desenvolvimento de SaaS, ERPs, CRMs e APIs sob medida com segurança e alta escala pela OrionX®." />
+    <meta name="twitter:image" content="https://orionxbrasil.com/imagens/OrionX_Logotipo_laranja_R.png" />
+
+    <!-- Structured Data -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -35,18 +73,19 @@
           "@type": "BreadcrumbList",
           "itemListElement": [
             { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://orionxbrasil.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Plataformas Escaláveis & SaaS", "item": "https://orionxbrasil.com/plataformas-escalaveis.html" }
+            { "@type": "ListItem", "position": 2, "name": "Plataformas Escaláveis e SaaS", "item": "https://orionxbrasil.com/plataformas-escalaveis.html" }
           ]
         },
         {
           "@type": "Service",
-          "name": "Plataformas Escaláveis & SaaS",
+          "name": "Plataformas Escaláveis e SaaS",
           "description": "Desenvolvimento de plataformas SaaS, APIs escaláveis, CRMs e painéis administrativos sob medida com Node.js, TypeScript e infraestrutura de alta disponibilidade.",
           "url": "https://orionxbrasil.com/plataformas-escalaveis.html",
           "provider": {
             "@type": "Organization",
             "name": "OrionX",
-            "url": "https://orionxbrasil.com/"
+            "url": "https://orionxbrasil.com/",
+            "taxID": "58.241.893/0001-47"
           },
           "areaServed": "BR"
         }
@@ -54,502 +93,654 @@
     }
     </script>
 
-    <!-- Tailwind CSS -->
-    <link rel="stylesheet" href="compiled-tailwind.css" />
-
-    <!-- Fonts -->
+    <!-- Preconnect -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&family=Montserrat:wght@300;400;700&family=JetBrains+Mono:wght@400;700&display=swap"
-        rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
-        rel="stylesheet" />
 
-    <!-- Configurações do Tailwind gerenciadas via tailwind.config.js -->
+    <!-- Critical CSS aligned with index.html -->
     <style>
-        /* Blueprint Grid Background */
-        .blueprint-bg {
-            background-color: #030201;
-            background-image: 
-                linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-            background-size: 40px 40px;
+        :root {
+            --primary: #FF5700;
+            --primary-dark: #C2410C;
+            --bg-dark: #0A0C10;
         }
 
-        .node-pulse {
-            animation: pulse-ring 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+        .text-primary-contrast {
+            color: var(--primary-dark) !important;
         }
 
-        @keyframes pulse-ring {
-            0% { transform: scale(0.8); opacity: 0.5; }
-            80%, 100% { transform: scale(2.5); opacity: 0; }
+        .bg-primary {
+            background-color: var(--primary) !important;
         }
 
-        .data-stream {
-            position: absolute;
-            background: linear-gradient(90deg, transparent, #FF5700, transparent);
-            height: 2px;
-            width: 100px;
-            animation: stream 3s linear infinite;
-            opacity: 0.5;
+        body {
+            margin: 0;
+            font-family: 'Exo 2', sans-serif;
+            background-color: #fff;
+            color: #1e293b;
+            overflow-x: hidden;
         }
 
-        @keyframes stream {
-            0% { left: -100px; }
-            100% { left: 100%; }
+        .font-display {
+            font-family: 'Space Grotesk', sans-serif;
         }
 
-        /* Glass Node */
-        .glass-node {
-            background: rgba(255, 255, 255, 0.02);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
-            transition: all 0.3s ease;
+        .font-hero-display {
+            font-family: 'Orbitron', sans-serif !important;
         }
 
-        .glass-node:hover {
-            border-color: rgba(255, 87, 0, 0.4);
-            box-shadow: 0 4px 30px rgba(255, 87, 0, 0.1);
-            transform: translateY(-2px);
-        }
-
-        /* Modal Styles */
+        /* Modal & Lightbox */
         .modal-overlay {
             opacity: 0;
             visibility: hidden;
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            transition: opacity 0.3s ease, visibility 0.3s ease;
         }
+
         .modal-overlay.active {
             opacity: 1;
             visibility: visible;
         }
+
         .modal-content {
-            transform: scale(0.9) translateY(20px);
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            transform: scale(0.96) translateY(16px);
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
         }
+
         .modal-overlay.active .modal-content {
             transform: scale(1) translateY(0);
         }
-        
+
         .custom-scrollbar::-webkit-scrollbar {
             width: 6px;
         }
+
         .custom-scrollbar::-webkit-scrollbar-track {
             background: rgba(255, 255, 255, 0.05);
         }
+
         .custom-scrollbar::-webkit-scrollbar-thumb {
             background: #FF5700;
             border-radius: 10px;
         }
 
-        /* Lightbox Zoom */
         .lightbox-overlay {
             opacity: 0;
             visibility: hidden;
-            transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+            transition: opacity 0.3s ease, visibility 0.3s ease;
         }
+
         .lightbox-overlay.active {
             opacity: 1;
             visibility: visible;
         }
+
         .lightbox-img-wrap {
-            transform: scale(0.92);
-            transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
             cursor: grab;
             touch-action: none;
         }
-        .lightbox-overlay.active .lightbox-img-wrap {
-            transform: scale(1);
-        }
+
         .lightbox-img-wrap.dragging {
             cursor: grabbing;
         }
+
         .lightbox-img-wrap img {
-            max-width: 95vw;
-            max-height: 90vh;
+            max-width: 94vw;
+            max-height: 88vh;
             object-fit: contain;
-            transition: transform 0.25s ease;
+            transition: transform 0.2s ease;
             transform-origin: center center;
         }
-        .zoom-controls {
-            display: flex;
-            gap: 8px;
-            position: fixed;
-            bottom: 24px;
-            left: 50%;
-            transform: translateX(-50%);
-            z-index: 210;
-        }
-        .zoom-controls button {
-            width: 44px;
-            height: 44px;
-            border-radius: 50%;
-            background: rgba(255,255,255,0.08);
-            border: 1px solid rgba(255,255,255,0.15);
-            color: white;
-            font-size: 20px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            backdrop-filter: blur(12px);
-            transition: all 0.2s;
-        }
-        .zoom-controls button:hover {
-            background: #FF5700;
-            border-color: #FF5700;
-        }
     </style>
+
+    <!-- Tailwind Compiled CSS -->
+    <link rel="stylesheet" href="compiled-tailwind.css" />
+
+    <!-- Fonts (non-blocking) -->
+    <link rel="preload"
+        href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700&family=Montserrat:wght@600;700;800&family=Orbitron:wght@700;900&family=Space+Grotesk:wght@500;600;700&display=swap"
+        as="style" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript>
+        <link rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700&family=Montserrat:wght@600;700;800&family=Orbitron:wght@700;900&family=Space+Grotesk:wght@500;600;700&display=swap" />
+    </noscript>
+
+    <!-- Material Symbols Outlined (non-blocking) -->
+    <link rel="preload"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,500,0,0&display=swap"
+        as="style" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript>
+        <link rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,500,0,0&display=swap" />
+    </noscript>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css" />
 </head>
 
-<body class="bg-background-dark font-body text-slate-100 selection:bg-primary selection:text-white blueprint-bg">
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P5SG3RWQ"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
+<body class="bg-white font-body text-slate-900 antialiased selection:bg-primary selection:text-white">
+    <!-- Scroll Progress Energy Bar -->
+    <div id="scroll-progress-bar" aria-hidden="true"></div>
 
-    <!-- Top Navigation -->
-    <header class="fixed top-0 w-full z-50 bg-background-dark/80 backdrop-blur-lg border-b border-white/5">
-        <div class="max-w-7xl mx-auto px-4 md:px-6 h-16 md:h-20 flex items-center justify-between">
-            <a href="index.html" class="flex items-center gap-2">
-                <img src="imagens/OrionX_Logotipo principal laranja (1).webp" alt="OrionX Logo"
-                    class="h-7 md:h-9 w-auto">
-            </a>
-            <nav class="hidden md:flex items-center gap-8">
-                <a class="font-accent font-bold text-[10px] uppercase tracking-[0.2em] hover:text-primary transition-colors text-slate-400"
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P5SG3RWQ" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+
+    <!-- Top Navigation (Same standard as Home) -->
+    <header id="site-header"
+        class="fixed top-0 w-full z-50 bg-[#07080C]/90 backdrop-blur-xl border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 h-16 md:h-[72px] flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <a href="index.html" aria-label="OrionX® - Voltar ao Início" class="flex items-center">
+                    <img src="imagens/OrionX_Logotipo_laranja_R.webp" alt="Logotipo OrionX®" width="180" height="32"
+                        fetchpriority="high" loading="eager" class="h-8 md:h-9 w-auto">
+                </a>
+            </div>
+            <nav class="hidden md:flex items-center gap-7 lg:gap-9" aria-label="Navegação da página">
+                <a class="font-accent font-bold text-[11px] uppercase tracking-[0.18em] text-white/90 hover:text-primary transition-colors"
                     href="index.html">Início</a>
-                <a class="font-accent font-bold text-[10px] uppercase tracking-[0.2em] hover:text-primary transition-colors text-white border-b border-primary/50 pb-1"
-                    href="index.html#portfolio">Portfolio</a>
+                <a class="font-accent font-bold text-[11px] uppercase tracking-[0.18em] text-white/90 hover:text-primary transition-colors"
+                    href="#catalogo">Catálogo</a>
+                <a class="font-accent font-bold text-[11px] uppercase tracking-[0.18em] text-white/90 hover:text-primary transition-colors"
+                    href="#capacidades">O que Desenvolvemos</a>
+                <a class="font-accent font-bold text-[11px] uppercase tracking-[0.18em] text-white/90 hover:text-primary transition-colors"
+                    href="agentes-autonomos.html">Agentes de IA</a>
             </nav>
-            <button
-                class="bg-primary hover:bg-white hover:text-primary text-white font-display font-bold px-5 py-2 rounded-full transition-all uppercase text-[10px] tracking-widest shadow-[0_0_20px_rgba(255,87,0,0.3)]">
-                FALE CONOSCO
-            </button>
+            <div class="flex items-center gap-3">
+                <a href="https://wa.me/5569993190807?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20o%20desenvolvimento%20de%20um%20software%20ou%20plataforma%20SaaS%20com%20a%20OrionX."
+                    target="_blank" rel="noopener noreferrer" data-location="saas_header" data-label="Falar Agora"
+                    class="bg-primary text-white font-display font-bold px-3 py-2 md:px-5 md:py-2.5 rounded-xl hover:bg-orange-500 transition-colors uppercase text-[10px] md:text-[11px] tracking-wider shadow-md shadow-primary/25 inline-flex items-center gap-1.5">
+                    Falar Agora
+                    <span class="material-symbols-outlined text-sm hidden sm:inline" aria-hidden="true">arrow_right_alt</span>
+                </a>
+                <button id="mobile-menu-btn" type="button" aria-label="Abrir Menu" aria-expanded="false"
+                    aria-controls="mobile-menu"
+                    class="md:hidden flex flex-col justify-center items-center gap-1.5 w-11 h-11 rounded-xl hover:bg-white/10 transition-colors"
+                    onclick="toggleMobileMenu()">
+                    <span class="block w-6 h-0.5 bg-white rounded-full"></span>
+                    <span class="block w-6 h-0.5 bg-white rounded-full"></span>
+                    <span class="block w-4 h-0.5 bg-primary self-start ml-2.5 rounded-full"></span>
+                </button>
+            </div>
         </div>
+        <nav id="mobile-menu"
+            class="hidden md:hidden bg-[#07080C]/95 backdrop-blur-xl border-t border-white/10 px-6 py-5 space-y-1 shadow-xl"
+            aria-label="Menu Mobile">
+            <a class="block font-accent font-bold text-xs uppercase tracking-widest text-white/90 hover:text-primary transition-colors py-3 border-b border-white/10"
+                href="index.html" onclick="toggleMobileMenu()">Voltar ao Início</a>
+            <a class="block font-accent font-bold text-xs uppercase tracking-widest text-white/90 hover:text-primary transition-colors py-3 border-b border-white/10"
+                href="#catalogo" onclick="toggleMobileMenu()">Catálogo</a>
+            <a class="block font-accent font-bold text-xs uppercase tracking-widest text-white/90 hover:text-primary transition-colors py-3 border-b border-white/10"
+                href="#capacidades" onclick="toggleMobileMenu()">O que Desenvolvemos</a>
+            <a class="block font-accent font-bold text-xs uppercase tracking-widest text-white/90 hover:text-primary transition-colors py-3"
+                href="agentes-autonomos.html" onclick="toggleMobileMenu()">Agentes de IA</a>
+        </nav>
     </header>
 
-    <!-- Hero Blueprint Section -->
-    <section class="pt-32 pb-20 relative overflow-hidden min-h-[70vh] flex flex-col justify-center">
-        <!-- Radial Glow -->
-        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,87,0,0.08),transparent_60%)] pointer-events-none"></div>
-        
-        <div class="container mx-auto px-4 relative z-10">
-            <div class="text-center max-w-5xl mx-auto">
-                <div class="inline-flex items-center gap-2 mb-6 border border-white/10 bg-white/5 px-4 py-1.5 rounded-full backdrop-blur-sm">
-                    <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
-                    <span class="font-mono text-[10px] text-slate-300 tracking-widest uppercase">Sistema Base // Nível Enterprise</span>
-                </div>
-                
-                <h1 class="font-display font-black text-4xl md:text-7xl lg:text-8xl text-white uppercase tracking-tighter leading-[1.1] mb-8 drop-shadow-lg">
-                    Ideias que se tornam <br>
-                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-400 italic">Negócios Reais</span>
-                </h1>
-                
-                <p class="font-body text-slate-400 text-lg md:text-2xl max-w-3xl mx-auto font-light leading-relaxed">
-                    Não importa o tamanho do seu desafio, nossa <span class="text-white font-bold">Fábrica de Softwares</span> constrói a tecnologia necessária para ele rodar. De checkouts inteligentes a dashboards de gestão, tiramos sua ideia do papel.
-                </p>
-                
-                <div class="mt-12">
-                    <button class="bg-primary text-white font-display font-bold px-10 py-5 rounded-xl hover:scale-105 transition-all uppercase tracking-widest text-sm shadow-[0_0_30px_rgba(255,87,0,0.4)]">
-                        DESENVOLVER MEU SOFTWARE
-                    </button>
-                </div>
+    <main>
+        <!-- Section 1: Hero (Clean Dark + Interactive Neural Mesh matching Home) -->
+        <section
+            class="hero-gradient min-h-[78svh] flex items-center pt-28 pb-16 md:pt-32 md:pb-20 relative overflow-hidden"
+            id="hero">
+            <div id="hero-bg-stage" class="absolute inset-0 w-full h-full z-0 overflow-hidden" aria-hidden="true">
+                <canvas id="hero-bg-canvas" class="w-full h-full block"></canvas>
             </div>
-        </div>
-    </section>
-
-    <!-- The Diagram Section -->
-    <section class="py-16 relative z-10 border-y border-white/5 bg-black/40 backdrop-blur-md">
-        <div class="container mx-auto px-4">
-            <div class="text-center mb-16">
-                <h2 class="font-display font-bold text-2xl text-white uppercase tracking-widest">Orion <span class="text-primary italic">Blueprint</span></h2>
-                <p class="font-mono text-xs text-slate-500 mt-2">// O que rola nos bastidores</p>
+            <div
+                class="absolute inset-0 bg-gradient-to-r from-[#07080C]/80 via-[#07080C]/40 to-transparent pointer-events-none z-[1]">
             </div>
 
-            <!-- CSS Grid Diagram -->
-            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 relative">
-                
-                <!-- Connection Lines (Hidden on mobile) -->
-                <div class="hidden md:block absolute top-1/2 left-[15%] right-[15%] h-px bg-white/10 -translate-y-1/2 z-0">
-                    <div class="data-stream"></div>
-                </div>
-
-                <!-- Node 1: Front-end -->
-                <div class="glass-node p-8 rounded-2xl relative z-10 flex flex-col items-center text-center">
-                    <div class="w-16 h-16 rounded-xl bg-slate-900 border border-white/10 flex items-center justify-center mb-6 relative">
-                        <span class="material-symbols-outlined text-3xl text-slate-300">devices</span>
-                        <div class="absolute -top-1 -right-1 w-3 h-3 bg-green-500 rounded-full"></div>
-                    </div>
-                    <h3 class="font-display font-bold text-lg text-white mb-2 uppercase">Interfaces 3D</h3>
-                    <p class="font-mono text-[11px] text-slate-400">Next.js / React / WebGL<br>Alta performance de cliente.</p>
-                </div>
-
-                <!-- Node 2: API Gateway / Core -->
-                <div class="glass-node p-8 rounded-2xl relative z-10 flex flex-col items-center text-center border-t-2 border-t-primary bg-primary/5">
-                    <div class="w-20 h-20 rounded-2xl bg-primary/20 border border-primary/40 flex items-center justify-center mb-6 relative shadow-[0_0_30px_rgba(255,87,0,0.3)]">
-                        <span class="material-symbols-outlined text-4xl text-primary">hub</span>
-                        <div class="absolute inset-0 rounded-2xl border border-primary node-pulse opacity-50"></div>
-                    </div>
-                    <h3 class="font-display font-bold text-xl text-primary mb-2 uppercase">Core System</h3>
-                    <p class="font-mono text-[11px] text-slate-300">Node.js / NestJS<br>Arquitetura Multi-tenant e Eventos.</p>
-                </div>
-
-                <!-- Node 3: DB & AI -->
-                <div class="glass-node p-8 rounded-2xl relative z-10 flex flex-col items-center text-center">
-                    <div class="flex gap-4 mb-6">
-                        <div class="w-14 h-14 rounded-xl bg-slate-900 border border-white/10 flex items-center justify-center">
-                            <span class="material-symbols-outlined text-2xl text-slate-300">database</span>
-                        </div>
-                        <div class="w-14 h-14 rounded-xl bg-slate-900 border border-white/10 flex items-center justify-center">
-                            <span class="material-symbols-outlined text-2xl text-slate-300">psychology</span>
-                        </div>
-                    </div>
-                    <h3 class="font-display font-bold text-lg text-white mb-2 uppercase">Seguro & Conectado</h3>
-                    <p class="font-mono text-[11px] text-slate-400">Proteção total de dados e conexões externas via APIs e Webhooks.</p>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- O que podemos desenvolver -->
-    <section class="py-24 relative z-10">
-        <div class="container mx-auto px-4 max-w-6xl">
-            <div class="flex flex-col md:flex-row items-end justify-between mb-16 border-b border-white/10 pb-8">
-                <div>
-                    <h2 class="font-display font-black text-3xl md:text-5xl text-white uppercase tracking-tight">O que podemos <span class="text-primary italic">resolver</span></h2>
-                    <p class="font-accent text-sm text-slate-400 mt-2">Dê o próximo passo tecnológico com soluções validadas pelo mercado.</p>
-                </div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Solução 1 -->
-                <div class="bg-white/5 border border-white/10 p-8 rounded-xl hover:bg-white/10 transition-all group">
-                    <span class="material-symbols-outlined text-primary mb-4 text-4xl group-hover:scale-110 transition-transform">shopping_cart_checkout</span>
-                    <h4 class="font-display font-bold text-white uppercase text-lg mb-3">Checkouts & Pagamentos</h4>
-                    <p class="text-sm text-slate-400 leading-relaxed font-light">Sistemas de pagamento personalizados com Stripe, Pagar.me ou gateways nacionais. Total controle de assinaturas e vendas recorrentes.</p>
-                </div>
-                <!-- Solução 2 -->
-                <div class="bg-white/5 border border-white/10 p-8 rounded-xl hover:bg-white/10 transition-all group">
-                    <span class="material-symbols-outlined text-primary mb-4 text-4xl group-hover:scale-110 transition-transform">storefront</span>
-                    <h4 class="font-display font-bold text-white uppercase text-lg mb-3">Lojas Virtuais Próprias</h4>
-                    <p class="text-sm text-slate-400 leading-relaxed font-light">E-commerces de alta performance feitos sob medida, sem as limitações de plataformas prontas. Foco total em conversão e velocidade.</p>
-                </div>
-                <!-- Solução 3 -->
-                <div class="bg-white/5 border border-white/10 p-8 rounded-xl hover:bg-white/10 transition-all group">
-                    <span class="material-symbols-outlined text-primary mb-4 text-4xl group-hover:scale-110 transition-transform">dashboard_customize</span>
-                    <h4 class="font-display font-bold text-white uppercase text-lg mb-3">Gestão de Empresas</h4>
-                    <p class="text-sm text-slate-400 leading-relaxed font-light">Dashboards administrativos para controle total do seu negócio. Visualize lucros, estoque e equipe em tempo real com dados centralizados.</p>
-                </div>
-                <!-- Solução 4 -->
-                <div class="bg-white/5 border border-white/10 p-8 rounded-xl hover:bg-white/10 transition-all group">
-                    <span class="material-symbols-outlined text-primary mb-4 text-4xl group-hover:scale-110 transition-transform">sync_alt</span>
-                    <h4 class="font-display font-bold text-white uppercase text-lg mb-3">Integração de Sistemas</h4>
-                    <p class="text-sm text-slate-400 leading-relaxed font-light">Fazemos seus softwares conversarem entre si. Integre CRMs, ERPs e ferramentas externas de forma automática e segura.</p>
-                </div>
-                <!-- Solução 5 -->
-                <div class="bg-white/5 border border-white/10 p-8 rounded-xl hover:bg-white/10 transition-all group">
-                    <span class="material-symbols-outlined text-primary mb-4 text-4xl group-hover:scale-110 transition-transform">api</span>
-                    <h4 class="font-display font-bold text-white uppercase text-lg mb-3">APIs & Webhooks</h4>
-                    <p class="text-sm text-slate-400 leading-relaxed font-light">Crie sua própria infraestrutura de API para que outros parceiros ou aplicativos possam se conectar ao seu núcleo de negócio.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="py-24 bg-black/60 relative border-t border-white/5">
-        <div class="container mx-auto px-4">
-            <div class="text-center mb-16">
-                <span class="font-mono text-primary text-xs tracking-widest uppercase mb-2 block">Portfólio & Lab</span>
-                <h2 class="font-display font-black text-3xl md:text-5xl text-white uppercase tracking-tight">Nossa Fábrica de <span class="text-primary italic">Softwares</span></h2>
-                <p class="font-body text-slate-400 mt-4 max-w-2xl mx-auto">Sistemas sob medida e produtos escaláveis desenvolvidos para resolver gargalos específicos da sua indústria.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-                
-                <!-- Plataforma 1: SaaS de Contabilidade -->
-                <div onclick="openModal('contabilidade')" class="group relative rounded-2xl overflow-hidden glass-node flex flex-col h-full border border-white/10 shadow-2xl cursor-pointer">
-                    <div class="aspect-[16/9] bg-slate-900 border-b border-white/10 relative overflow-hidden">
-                        <img loading="lazy" decoding="async" src="imagens/lp_placeholder_1_1774644503727.webp" alt="SaaS Contabilidade" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity duration-500 scale-100 group-hover:scale-105">
-                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 to-transparent"></div>
-                        <div class="absolute top-4 right-4 bg-green-500/20 text-green-400 border border-green-500/30 px-3 py-1 rounded-full font-mono text-[10px] uppercase font-bold flex items-center gap-1.5 backdrop-blur-sm">
-                            <span class="w-1.5 h-1.5 bg-green-400 rounded-full animate-pulse"></span> Produção
-                        </div>
-                    </div>
-                    <div class="p-8 flex-1 flex flex-col">
-                        <div class="flex items-center gap-2 mb-3">
-                            <span class="text-[10px] font-mono text-primary border border-primary/30 bg-primary/10 px-2 py-0.5 rounded uppercase">ERP / Contabilidade</span>
-                        </div>
-                        <h3 class="font-display font-bold text-2xl text-white uppercase mb-2 drop-shadow-md">SaaS de Contabilidade</h3>
-                        <p class="font-body text-slate-400 text-sm mb-6 flex-1">Solução desenvolvida para operação em larga escala onde é possível organizar a contabilidade de PF e PJ, podendo adicionar mais de 1 empresa, gerindo assinaturas, fluxos e emissão complexa de dados.</p>
-                        <span class="flex items-center gap-2 text-primary font-accent text-xs font-bold uppercase tracking-widest group-hover:text-white transition-colors w-fit">
-                            Conheça o Projeto <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
-                        </span>
-                    </div>
-                </div>
-
-                <!-- Plataforma 2: SaaS de Assinatura -->
-                <div onclick="openModal('assinatura')" class="group relative rounded-2xl overflow-hidden glass-node flex flex-col h-full border border-white/10 shadow-2xl cursor-pointer">
-                    <div class="aspect-[16/9] bg-slate-900 border-b border-white/10 relative overflow-hidden">
-                        <img loading="lazy" decoding="async" src="imagens/lp_placeholder_1_1774644503727.webp" alt="SaaS Assinatura" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity duration-500 scale-100 group-hover:scale-105" style="filter: hue-rotate(30deg);">
-                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 to-transparent"></div>
-                        <div class="absolute top-4 right-4 bg-green-500/20 text-green-400 border border-green-500/30 px-3 py-1 rounded-full font-mono text-[10px] uppercase font-bold flex items-center gap-1.5 backdrop-blur-sm">
-                            <span class="w-1.5 h-1.5 bg-green-400 rounded-full animate-pulse"></span> Produção
-                        </div>
-                    </div>
-                    <div class="p-8 flex-1 flex flex-col">
-                        <div class="flex items-center gap-2 mb-3">
-                            <span class="text-[10px] font-mono text-primary border border-primary/30 bg-primary/10 px-2 py-0.5 rounded uppercase">Assinatura / Clube</span>
-                        </div>
-                        <h3 class="font-display font-bold text-2xl text-white uppercase mb-2 drop-shadow-md">SaaS de Assinatura</h3>
-                        <p class="font-body text-slate-400 text-sm mb-6 flex-1">Clube de benefícios com dashboard completa, gestão de funcionários, financeiro e checkout integrado à página.</p>
-                        <span class="flex items-center gap-2 text-primary font-accent text-xs font-bold uppercase tracking-widest group-hover:text-white transition-colors w-fit">
-                            Conheça o Projeto <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
-                        </span>
-                    </div>
-                </div>
-
-                <!-- Plataforma 3: SaaS Gestão de Lotes -->
-                <div onclick="openModal('lotes')" class="group relative rounded-2xl overflow-hidden glass-node flex flex-col h-full border border-white/10 shadow-2xl cursor-pointer">
-                    <div class="aspect-[16/9] bg-slate-900 border-b border-white/10 relative overflow-hidden">
-                        <img loading="lazy" decoding="async" src="imagens/lp_placeholder_2_1774644522197.webp" alt="SaaS Gestão de Lotes" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity duration-500 scale-100 group-hover:scale-105">
-                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 to-transparent"></div>
-                        <div class="absolute top-4 right-4 bg-green-500/20 text-green-400 border border-green-500/30 px-3 py-1 rounded-full font-mono text-[10px] uppercase font-bold flex items-center gap-1.5 backdrop-blur-sm">
-                            <span class="w-1.5 h-1.5 bg-green-400 rounded-full animate-pulse"></span> Produção
-                        </div>
-                    </div>
-                    <div class="p-8 flex-1 flex flex-col">
-                        <div class="flex items-center gap-2 mb-3">
-                            <span class="text-[10px] font-mono text-primary border border-primary/30 bg-primary/10 px-2 py-0.5 rounded uppercase">Real Estate / Automação</span>
-                        </div>
-                        <h3 class="font-display font-bold text-2xl text-white uppercase mb-2 drop-shadow-md">SaaS Gestão de Lotes</h3>
-                        <p class="font-body text-slate-400 text-sm mb-6 flex-1">Automação de reservas para imobiliárias e incorporadoras, com integração no WhatsApp e confirmação de reservas e pagamento.</p>
-                        <span class="flex items-center gap-2 text-primary font-accent text-xs font-bold uppercase tracking-widest group-hover:text-white transition-colors w-fit">
-                            Conheça o Projeto <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
-                        </span>
-                    </div>
-                </div>
-
-                <!-- Plataforma 4: SaaS Gestão de Afiliados -->
-                <div onclick="openModal('afiliados')" class="group relative rounded-2xl overflow-hidden glass-node flex flex-col h-full border border-white/10 shadow-2xl cursor-pointer">
-                    <div class="aspect-[16/9] bg-slate-900 border-b border-white/10 relative overflow-hidden">
-                        <img loading="lazy" decoding="async" src="imagens/saas_afiliados_card.webp" alt="SaaS Afiliados" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity duration-500 scale-100 group-hover:scale-105">
-                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 to-transparent"></div>
-                        <div class="absolute top-4 right-4 bg-green-500/20 text-green-400 border border-green-500/30 px-3 py-1 rounded-full font-mono text-[10px] uppercase font-bold flex items-center gap-1.5 backdrop-blur-sm">
-                            <span class="w-1.5 h-1.5 bg-green-400 rounded-full animate-pulse"></span> Produção
-                        </div>
-                    </div>
-                    <div class="p-8 flex-1 flex flex-col">
-                        <div class="flex items-center gap-2 mb-3">
-                            <span class="text-[10px] font-mono text-primary border border-primary/30 bg-primary/10 px-2 py-0.5 rounded uppercase">Afiliados / Métricas</span>
-                        </div>
-                        <h3 class="font-display font-bold text-2xl text-white uppercase mb-2 drop-shadow-md">SaaS Gestão de Afiliados</h3>
-                        <p class="font-body text-slate-400 text-sm mb-6 flex-1">Composto por várias etapas desde a organização de contatos, métricas do site, checkout integrado com API do banco ASAAS, automação no atendimento e gestão de afiliados.</p>
-                        <span class="flex items-center gap-2 text-primary font-accent text-xs font-bold uppercase tracking-widest group-hover:text-white transition-colors w-fit">
-                            Conheça o Projeto <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
-                        </span>
-                    </div>
-                </div>
-
-                <!-- Plataforma 5 (Em Andamento) -->
-                <div class="group relative rounded-2xl overflow-hidden border border-dashed border-white/20 flex flex-col h-full bg-slate-950/50 backdrop-blur-sm shadow-inner">
-                    <div class="aspect-[16/9] relative flex items-center justify-center bg-[#010101] border-b border-white/5 opacity-80">
-                         <div class="absolute inset-0 blueprint-bg opacity-30"></div>
-                         <div class="w-16 h-16 border border-white/20 rounded-xl bg-white/5 flex items-center justify-center relative z-10 animate-pulse">
-                            <span class="material-symbols-outlined text-white/40 text-3xl">palette</span>
-                         </div>
-                        <div class="absolute top-4 right-4 bg-primary/20 text-primary border border-primary/30 px-3 py-1 rounded-full font-mono text-[10px] uppercase font-bold flex items-center gap-1.5 backdrop-blur-sm">
-                            <span class="material-symbols-outlined text-[12px]">code</span> Em Lab
-                        </div>
-                    </div>
-                    <div class="p-8 flex-1 flex flex-col">
-                        <div class="flex items-center gap-2 mb-3">
-                            <span class="text-[10px] font-mono text-white/50 border border-white/10 bg-white/5 px-2 py-0.5 rounded uppercase">Design / AI</span>
-                        </div>
-                        <h3 class="font-display font-bold text-xl text-white/80 uppercase mb-2">Software de Itens Personalizados</h3>
-                        <p class="font-body text-slate-500 text-sm flex-1">Sistema para que o cliente consiga desenvolver uma arte para sua festa. Cartões, cardápios, convites, tudo de itens para festa e personalização do designer, com inteligência artificial.</p>
-                    </div>
-                </div>
-
-                <!-- Plataforma 6 (Em Andamento) -->
-                <div class="group relative rounded-2xl overflow-hidden border border-dashed border-white/20 flex flex-col h-full bg-slate-950/50 backdrop-blur-sm shadow-inner">
-                    <div class="aspect-[16/9] relative flex items-center justify-center bg-[#010101] border-b border-white/5 opacity-80">
-                         <div class="absolute inset-0 blueprint-bg opacity-30"></div>
-                         <div class="w-16 h-16 border border-white/20 rounded-xl bg-white/5 flex items-center justify-center relative z-10 animate-pulse delay-150">
-                            <span class="material-symbols-outlined text-white/40 text-3xl">school</span>
-                         </div>
-                        <div class="absolute top-4 right-4 bg-primary/20 text-primary border border-primary/30 px-3 py-1 rounded-full font-mono text-[10px] uppercase font-bold flex items-center gap-1.5 backdrop-blur-sm">
-                            <span class="material-symbols-outlined text-[12px]">code</span> Em Lab
-                        </div>
-                    </div>
-                    <div class="p-8 flex-1 flex flex-col">
-                        <div class="flex items-center gap-2 mb-3">
-                            <span class="text-[10px] font-mono text-white/50 border border-white/10 bg-white/5 px-2 py-0.5 rounded uppercase">EdTech / Cursos</span>
-                        </div>
-                        <h3 class="font-display font-bold text-xl text-white/80 uppercase mb-2">Software de Aulas</h3>
-                        <p class="font-body text-slate-500 text-sm flex-1">Integração e organização de uma dashboard para cursos e áreas de membro, com integração de checkout via API do banco.</p>
-                    </div>
-                </div>
-
-                <!-- Card Final (CTA) -->
-                <div class="group relative rounded-2xl overflow-hidden border border-dashed border-primary/30 flex flex-col items-center justify-center p-12 bg-primary/5 hover:bg-primary/10 transition-all cursor-pointer min-h-[300px] md:col-span-2">
-                    <span class="material-symbols-outlined text-primary text-5xl mb-6 animate-bounce-slow">rocket_launch</span>
-                    <h3 class="font-display font-bold text-2xl text-white uppercase mb-2 italic">Sua Ideia Aqui</h3>
-                    <p class="text-[10px] text-primary font-bold uppercase tracking-[0.3em] font-accent mb-6">Pronto para o próximo nível?</p>
-                    <a href="https://wa.me/5569993190807?text=Quero%20desenvolver%20um%20software%20personalizado%20com%20a%20OrionX!" target="_blank" rel="noopener noreferrer" class="bg-primary text-white font-display font-bold px-6 py-3 rounded-lg text-[10px] uppercase tracking-widest active:scale-95 transition-all">
-                        VAMOS DESENVOLVER SEU SOFTWARE
+            <div class="max-w-7xl mx-auto px-4 md:px-6 relative z-10 w-full pointer-events-none">
+                <div class="max-w-3xl pointer-events-auto">
+                    <a href="index.html"
+                        class="hero-stagger inline-flex items-center gap-1.5 text-xs font-accent font-bold uppercase tracking-widest text-slate-400 hover:text-primary transition-colors mb-5">
+                        <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_back</span>
+                        Voltar para a página principal
                     </a>
+
+                    <h1
+                        class="hero-stagger font-hero font-hero-display font-black text-3xl sm:text-5xl lg:text-[3.3rem] xl:text-[3.7rem] text-white leading-[1.08] mb-5 drop-shadow-[0_4px_24px_rgba(0,0,0,0.6)] tracking-tight">
+                        Plataformas SaaS e <span class="text-primary">Sistemas Sob Medida</span>
+                    </h1>
+
+                    <p class="hero-stagger font-body text-base sm:text-lg text-slate-200 max-w-2xl mb-8 leading-relaxed">
+                        Desenvolvemos o motor digital do seu negócio: dashboards gerenciais, checkouts recorrentes,
+                        sistemas multi-empresa e APIs prontas para crescer com segurança.
+                    </p>
+
+                    <div class="hero-stagger grid grid-cols-2 sm:flex sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-3.5">
+                        <a href="#catalogo"
+                            class="bg-primary text-white font-display font-bold px-3 py-2.5 sm:px-6 sm:py-3.5 rounded-xl hover:bg-orange-500 hover:-translate-y-0.5 transition-all uppercase tracking-normal sm:tracking-wide text-[10px] sm:text-xs md:text-[13px] shadow-lg shadow-primary/30 w-full sm:w-auto whitespace-nowrap text-center inline-flex items-center justify-center gap-1 sm:gap-2">
+                            <span class="sm:hidden">Ver Catálogo</span>
+                            <span class="hidden sm:inline">Explorar Catálogo de Sistemas</span>
+                            <span class="material-symbols-outlined text-sm sm:text-lg" aria-hidden="true">arrow_right_alt</span>
+                        </a>
+                        <a href="https://wa.me/5569993190807?text=Ol%C3%A1!%20Quero%20desenvolver%20um%20software%20ou%20plataforma%20SaaS%20com%20a%20OrionX."
+                            target="_blank" rel="noopener noreferrer" data-location="saas_hero"
+                            data-label="Desenvolver Meu Software"
+                            class="bg-white/10 backdrop-blur-md border border-white/25 text-white font-display font-bold px-3 py-2.5 sm:px-6 sm:py-3.5 rounded-xl hover:bg-white hover:text-slate-950 transition-all uppercase tracking-normal sm:tracking-wide text-[10px] sm:text-xs md:text-[13px] w-full sm:w-auto whitespace-nowrap text-center inline-flex items-center justify-center">
+                            <span class="sm:hidden">Criar Software</span>
+                            <span class="hidden sm:inline">Desenvolver Meu Software</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Catálogo Organizado e Escaneável (Filterable, Clean Cards + Full Modal on Click) -->
+        <section class="py-16 md:py-24 bg-slate-50 border-b border-slate-200/70" id="catalogo">
+            <div class="max-w-7xl mx-auto px-4 md:px-6">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 md:mb-12">
+                    <div class="max-w-2xl">
+                        <h2 class="font-display font-black text-3xl md:text-5xl text-slate-950 uppercase leading-tight">
+                            Catálogo de Plataformas
+                        </h2>
+                        <p class="text-slate-600 text-sm md:text-base mt-3 leading-relaxed">
+                            Clique em qualquer sistema em produção para ver as telas reais em zoom e as especificações
+                            completas.
+                        </p>
+                    </div>
+
+                    <!-- Interactive Status Filter -->
+                    <div class="flex flex-wrap gap-2 bg-white p-1.5 rounded-2xl border border-slate-200 shadow-sm w-fit"
+                        role="tablist" aria-label="Filtrar sistemas do catálogo">
+                        <button type="button" role="tab" aria-selected="true" data-cat-filter="all"
+                            class="bg-slate-950 text-white font-display font-bold text-xs uppercase tracking-wider px-4 py-2 rounded-xl transition-colors cursor-pointer">
+                            Todos (6)
+                        </button>
+                        <button type="button" role="tab" aria-selected="false" data-cat-filter="producao"
+                            class="text-slate-600 hover:text-slate-950 font-display font-bold text-xs uppercase tracking-wider px-4 py-2 rounded-xl transition-colors cursor-pointer">
+                            Em Produção (4)
+                        </button>
+                        <button type="button" role="tab" aria-selected="false" data-cat-filter="lab"
+                            class="text-slate-600 hover:text-slate-950 font-display font-bold text-xs uppercase tracking-wider px-4 py-2 rounded-xl transition-colors cursor-pointer">
+                            Em Lab (2)
+                        </button>
+                    </div>
                 </div>
 
-            </div>
-        </div>
-    </section>
+                <!-- Clean 2-Column Catalog Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-7" id="catalog-grid">
+                    <!-- 1. SaaS de Contabilidade -->
+                    <article data-cat-status="producao" onclick="openModal('contabilidade')"
+                        class="tilt-card group bg-white rounded-3xl overflow-hidden border border-slate-200 hover:border-primary/50 shadow-sm hover:shadow-xl flex flex-col cursor-pointer">
+                        <div class="relative aspect-[16/9] bg-slate-950 overflow-hidden">
+                            <img loading="lazy" decoding="async" width="1400" height="788" src="dasboards/Captura de tela 2026-03-31 083414.webp"
+                                alt="Dashboard SaaS de Contabilidade"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent"></div>
+                            <span
+                                class="absolute top-4 left-4 px-3 py-1 bg-slate-950/80 backdrop-blur-md border border-white/15 text-orange-300 font-accent font-bold text-[10px] uppercase tracking-wider rounded-full">
+                                ERP e Contabilidade
+                            </span>
+                            <span
+                                class="absolute top-4 right-4 px-3 py-1 bg-emerald-500/20 backdrop-blur-md border border-emerald-400/40 text-emerald-300 font-accent font-bold text-[10px] uppercase tracking-wider rounded-full inline-flex items-center gap-1.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Produção
+                            </span>
+                        </div>
+                        <div class="p-6 md:p-7 flex flex-col justify-between flex-1">
+                            <div>
+                                <h3
+                                    class="font-display font-bold text-xl text-slate-950 uppercase mb-2 group-hover:text-primary-contrast transition-colors">
+                                    SaaS de Contabilidade</h3>
+                                <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                                    Gestão contábil PF e PJ em larga escala com suporte a múltiplas empresas e Open
+                                    Finance.
+                                </p>
+                                <div class="flex flex-wrap gap-2 mb-6">
+                                    <span class="text-[11px] font-accent font-bold uppercase tracking-wider bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg">Multi-empresa</span>
+                                    <span class="text-[11px] font-accent font-bold uppercase tracking-wider bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg">Open Finance</span>
+                                    <span class="text-[11px] font-accent font-bold uppercase tracking-wider bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg">LGPD</span>
+                                </div>
+                            </div>
+                            <span
+                                class="inline-flex items-center gap-2 text-primary-contrast font-accent font-bold text-xs uppercase tracking-wider group-hover:gap-3 transition-all">
+                                Ver Telas e Detalhes
+                                <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_right_alt</span>
+                            </span>
+                        </div>
+                    </article>
 
-    <!-- Modal de Detalhes -->
-    <div id="project-modal" class="modal-overlay fixed inset-0 z-[100] flex items-center justify-center p-4 md:p-8 bg-black/90 backdrop-blur-sm">
-        <div class="modal-content glass-node w-full max-w-5xl max-h-[90vh] overflow-hidden flex flex-col rounded-3xl relative">
-            <!-- Close Button -->
-            <button onclick="closeModal()" class="absolute top-6 right-6 z-50 w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white hover:bg-primary transition-all">
+                    <!-- 2. SaaS de Assinatura -->
+                    <article data-cat-status="producao" onclick="openModal('assinatura')"
+                        class="tilt-card group bg-white rounded-3xl overflow-hidden border border-slate-200 hover:border-primary/50 shadow-sm hover:shadow-xl flex flex-col cursor-pointer">
+                        <div class="relative aspect-[16/9] bg-slate-950 overflow-hidden">
+                            <img loading="lazy" decoding="async" width="1400" height="788" src="dasboards/Captura de tela 2026-03-31 085329.webp"
+                                alt="Dashboard SaaS de Assinatura"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent"></div>
+                            <span
+                                class="absolute top-4 left-4 px-3 py-1 bg-slate-950/80 backdrop-blur-md border border-white/15 text-orange-300 font-accent font-bold text-[10px] uppercase tracking-wider rounded-full">
+                                Assinatura e Clube
+                            </span>
+                            <span
+                                class="absolute top-4 right-4 px-3 py-1 bg-emerald-500/20 backdrop-blur-md border border-emerald-400/40 text-emerald-300 font-accent font-bold text-[10px] uppercase tracking-wider rounded-full inline-flex items-center gap-1.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Produção
+                            </span>
+                        </div>
+                        <div class="p-6 md:p-7 flex flex-col justify-between flex-1">
+                            <div>
+                                <h3
+                                    class="font-display font-bold text-xl text-slate-950 uppercase mb-2 group-hover:text-primary-contrast transition-colors">
+                                    SaaS de Assinatura</h3>
+                                <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                                    Clube de benefícios completo com painel administrativo, gestão de equipe, cartão PDF
+                                    e checkout integrado.
+                                </p>
+                                <div class="flex flex-wrap gap-2 mb-6">
+                                    <span class="text-[11px] font-accent font-bold uppercase tracking-wider bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg">Checkout Recorrente</span>
+                                    <span class="text-[11px] font-accent font-bold uppercase tracking-wider bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg">Área do Cliente</span>
+                                    <span class="text-[11px] font-accent font-bold uppercase tracking-wider bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg">WhatsApp</span>
+                                </div>
+                            </div>
+                            <span
+                                class="inline-flex items-center gap-2 text-primary-contrast font-accent font-bold text-xs uppercase tracking-wider group-hover:gap-3 transition-all">
+                                Ver Telas e Detalhes
+                                <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_right_alt</span>
+                            </span>
+                        </div>
+                    </article>
+
+                    <!-- 3. SaaS Gestão de Lotes -->
+                    <article data-cat-status="producao" onclick="openModal('lotes')"
+                        class="tilt-card group bg-white rounded-3xl overflow-hidden border border-slate-200 hover:border-primary/50 shadow-sm hover:shadow-xl flex flex-col cursor-pointer">
+                        <div class="relative aspect-[16/9] bg-slate-950 overflow-hidden">
+                            <img loading="lazy" decoding="async" width="1400" height="788" src="dasboards/Captura de tela 2026-03-31 091247.webp"
+                                alt="Dashboard SaaS Gestão de Lotes"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent"></div>
+                            <span
+                                class="absolute top-4 left-4 px-3 py-1 bg-slate-950/80 backdrop-blur-md border border-white/15 text-orange-300 font-accent font-bold text-[10px] uppercase tracking-wider rounded-full">
+                                Imobiliário e Automação
+                            </span>
+                            <span
+                                class="absolute top-4 right-4 px-3 py-1 bg-emerald-500/20 backdrop-blur-md border border-emerald-400/40 text-emerald-300 font-accent font-bold text-[10px] uppercase tracking-wider rounded-full inline-flex items-center gap-1.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Produção
+                            </span>
+                        </div>
+                        <div class="p-6 md:p-7 flex flex-col justify-between flex-1">
+                            <div>
+                                <h3
+                                    class="font-display font-bold text-xl text-slate-950 uppercase mb-2 group-hover:text-primary-contrast transition-colors">
+                                    SaaS Gestão de Lotes</h3>
+                                <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                                    Automação de reservas para imobiliárias e incorporadoras com confirmação automática
+                                    via WhatsApp.
+                                </p>
+                                <div class="flex flex-wrap gap-2 mb-6">
+                                    <span class="text-[11px] font-accent font-bold uppercase tracking-wider bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg">Reservas Online</span>
+                                    <span class="text-[11px] font-accent font-bold uppercase tracking-wider bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg">Multi-empreendimentos</span>
+                                    <span class="text-[11px] font-accent font-bold uppercase tracking-wider bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg">WhatsApp</span>
+                                </div>
+                            </div>
+                            <span
+                                class="inline-flex items-center gap-2 text-primary-contrast font-accent font-bold text-xs uppercase tracking-wider group-hover:gap-3 transition-all">
+                                Ver Telas e Detalhes
+                                <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_right_alt</span>
+                            </span>
+                        </div>
+                    </article>
+
+                    <!-- 4. SaaS Gestão de Afiliados -->
+                    <article data-cat-status="producao" onclick="openModal('afiliados')"
+                        class="tilt-card group bg-white rounded-3xl overflow-hidden border border-slate-200 hover:border-primary/50 shadow-sm hover:shadow-xl flex flex-col cursor-pointer">
+                        <div class="relative aspect-[16/9] bg-slate-950 overflow-hidden">
+                            <img loading="lazy" decoding="async" width="1400" height="788" src="dasboards/Captura de tela 2026-04-04 155353.webp"
+                                alt="Dashboard SaaS Gestão de Afiliados"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent"></div>
+                            <span
+                                class="absolute top-4 left-4 px-3 py-1 bg-slate-950/80 backdrop-blur-md border border-white/15 text-orange-300 font-accent font-bold text-[10px] uppercase tracking-wider rounded-full">
+                                Afiliados e Métricas
+                            </span>
+                            <span
+                                class="absolute top-4 right-4 px-3 py-1 bg-emerald-500/20 backdrop-blur-md border border-emerald-400/40 text-emerald-300 font-accent font-bold text-[10px] uppercase tracking-wider rounded-full inline-flex items-center gap-1.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Produção
+                            </span>
+                        </div>
+                        <div class="p-6 md:p-7 flex flex-col justify-between flex-1">
+                            <div>
+                                <h3
+                                    class="font-display font-bold text-xl text-slate-950 uppercase mb-2 group-hover:text-primary-contrast transition-colors">
+                                    SaaS Gestão de Afiliados</h3>
+                                <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                                    CRM comercial, métricas de vendas, gestão de afiliados e checkout integrado à API do
+                                    banco ASAAS.
+                                </p>
+                                <div class="flex flex-wrap gap-2 mb-6">
+                                    <span class="text-[11px] font-accent font-bold uppercase tracking-wider bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg">API ASAAS</span>
+                                    <span class="text-[11px] font-accent font-bold uppercase tracking-wider bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg">Gestão de Equipe</span>
+                                    <span class="text-[11px] font-accent font-bold uppercase tracking-wider bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg">Analytics</span>
+                                </div>
+                            </div>
+                            <span
+                                class="inline-flex items-center gap-2 text-primary-contrast font-accent font-bold text-xs uppercase tracking-wider group-hover:gap-3 transition-all">
+                                Ver Telas e Detalhes
+                                <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_right_alt</span>
+                            </span>
+                        </div>
+                    </article>
+
+                    <!-- 5. Software de Itens Personalizados (Lab) -->
+                    <article data-cat-status="lab"
+                        class="bg-white rounded-3xl overflow-hidden border border-dashed border-slate-300 flex flex-col">
+                        <div class="p-6 md:p-7 flex flex-col justify-between flex-1">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-4">
+                                    <div class="w-11 h-11 rounded-xl bg-slate-100 text-slate-700 flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-2xl" aria-hidden="true">palette</span>
+                                    </div>
+                                    <span
+                                        class="px-3 py-1 bg-primary/10 border border-primary/25 text-primary-contrast font-accent font-bold text-[10px] uppercase tracking-wider rounded-full">
+                                        Em Laboratório
+                                    </span>
+                                </div>
+                                <h3 class="font-display font-bold text-xl text-slate-900 uppercase mb-2">
+                                    Software de Itens Personalizados</h3>
+                                <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                                    Criador de artes com IA para festas e eventos: convites, cartões e cardápios
+                                    personalizáveis pelo próprio cliente.
+                                </p>
+                            </div>
+                            <span class="text-xs font-accent font-bold uppercase tracking-wider text-slate-400">
+                                Design e Inteligência Artificial
+                            </span>
+                        </div>
+                    </article>
+
+                    <!-- 6. Software de Aulas (Lab) -->
+                    <article data-cat-status="lab"
+                        class="bg-white rounded-3xl overflow-hidden border border-dashed border-slate-300 flex flex-col">
+                        <div class="p-6 md:p-7 flex flex-col justify-between flex-1">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-4">
+                                    <div class="w-11 h-11 rounded-xl bg-slate-100 text-slate-700 flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-2xl" aria-hidden="true">school</span>
+                                    </div>
+                                    <span
+                                        class="px-3 py-1 bg-primary/10 border border-primary/25 text-primary-contrast font-accent font-bold text-[10px] uppercase tracking-wider rounded-full">
+                                        Em Laboratório
+                                    </span>
+                                </div>
+                                <h3 class="font-display font-bold text-xl text-slate-900 uppercase mb-2">
+                                    Plataforma de Aulas e Membros</h3>
+                                <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                                    Área de membros e dashboard para cursos online com gestão de alunos e checkout
+                                    integrado via API bancária.
+                                </p>
+                            </div>
+                            <span class="text-xs font-accent font-bold uppercase tracking-wider text-slate-400">
+                                EdTech e Assinaturas
+                            </span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: O que Podemos Desenvolver (Balanced 3x2 Dark Section) -->
+        <section class="py-16 md:py-24 bg-slate-950 text-white relative overflow-hidden" id="capacidades">
+            <div class="absolute inset-0 dark-grid-pattern opacity-60 pointer-events-none"></div>
+            <div class="max-w-7xl mx-auto px-4 md:px-6 relative z-10">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                    <div class="max-w-2xl">
+                        <h2 class="font-display font-black text-3xl md:text-5xl text-white uppercase leading-tight">
+                            O que podemos <span class="text-primary">construir</span>
+                        </h2>
+                    </div>
+                    <p class="text-slate-400 text-sm md:text-base max-w-md leading-relaxed">
+                        Arquitetura limpa em Node.js, TypeScript, NestJS, PostgreSQL e Redis pensada para escalar sem
+                        gargalos.
+                    </p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" data-stagger-group>
+                    <div data-stagger-item
+                        class="bg-slate-900/90 border border-white/10 hover:border-primary/40 rounded-2xl p-7 transition-all">
+                        <div class="w-11 h-11 rounded-xl bg-primary/15 text-orange-400 flex items-center justify-center mb-5">
+                            <span class="material-symbols-outlined text-2xl" aria-hidden="true">shopping_cart_checkout</span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white uppercase mb-2">Checkouts e Pagamentos</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Assinaturas, cobrança recorrente e gateways (ASAAS, Stripe, Pagar.me) integrados ao seu fluxo.</p>
+                    </div>
+
+                    <div data-stagger-item
+                        class="bg-slate-900/90 border border-white/10 hover:border-primary/40 rounded-2xl p-7 transition-all">
+                        <div class="w-11 h-11 rounded-xl bg-primary/15 text-orange-400 flex items-center justify-center mb-5">
+                            <span class="material-symbols-outlined text-2xl" aria-hidden="true">dashboard_customize</span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white uppercase mb-2">Dashboards e Gestão</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Painéis sob medida para acompanhar financeiro, metas, equipe e indicadores em tempo real.</p>
+                    </div>
+
+                    <div data-stagger-item
+                        class="bg-slate-900/90 border border-white/10 hover:border-primary/40 rounded-2xl p-7 transition-all">
+                        <div class="w-11 h-11 rounded-xl bg-primary/15 text-orange-400 flex items-center justify-center mb-5">
+                            <span class="material-symbols-outlined text-2xl" aria-hidden="true">storefront</span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white uppercase mb-2">E-commerces Próprios</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Lojas virtuais de alta performance sem limitações de templates ou taxas abusivas.</p>
+                    </div>
+
+                    <div data-stagger-item
+                        class="bg-slate-900/90 border border-white/10 hover:border-primary/40 rounded-2xl p-7 transition-all">
+                        <div class="w-11 h-11 rounded-xl bg-primary/15 text-orange-400 flex items-center justify-center mb-5">
+                            <span class="material-symbols-outlined text-2xl" aria-hidden="true">sync_alt</span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white uppercase mb-2">Integração de Sistemas</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Conectamos CRMs, ERPs, WhatsApp e planilhas para eliminar retrabalho manual da equipe.</p>
+                    </div>
+
+                    <div data-stagger-item
+                        class="bg-slate-900/90 border border-white/10 hover:border-primary/40 rounded-2xl p-7 transition-all">
+                        <div class="w-11 h-11 rounded-xl bg-primary/15 text-orange-400 flex items-center justify-center mb-5">
+                            <span class="material-symbols-outlined text-2xl" aria-hidden="true">api</span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white uppercase mb-2">APIs e Webhooks</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Infraestrutura de APIs escaláveis e multi-tenant para conectar aplicativos e parceiros.</p>
+                    </div>
+
+                    <div data-stagger-item
+                        class="bg-slate-900/90 border border-white/10 hover:border-primary/40 rounded-2xl p-7 transition-all">
+                        <div class="w-11 h-11 rounded-xl bg-primary/15 text-orange-400 flex items-center justify-center mb-5">
+                            <span class="material-symbols-outlined text-2xl" aria-hidden="true">shield</span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white uppercase mb-2">Cloud, Segurança e LGPD</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Deploy em VPS/Linux com monitoramento contínuo, backups e 99.9% de disponibilidade.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Orange CTA Banner with Brand Pattern -->
+        <section class="bg-white py-16 md:py-24">
+            <div class="max-w-7xl mx-auto px-4 md:px-6">
+                <div
+                    class="rounded-[2rem] overflow-hidden cta-gradient text-white relative shadow-2xl p-8 sm:p-12 md:p-16">
+                    <div
+                        class="absolute inset-0 bg-[url('imagens/fundoorion.webp')] bg-cover bg-center opacity-20 mix-blend-multiply pointer-events-none">
+                    </div>
+
+                    <div class="relative z-10 max-w-3xl mx-auto text-center">
+                        <h2
+                            class="font-display font-black text-2xl sm:text-4xl md:text-5xl uppercase leading-tight mb-5">
+                            Pronto para tirar seu <span class="text-slate-950">software do papel</span>?
+                        </h2>
+                        <p class="font-body text-white/95 text-base md:text-lg leading-relaxed mb-8 max-w-2xl mx-auto">
+                            Agende uma conversa técnica gratuita para apresentarmos nossos projetos ao vivo e desenharmos
+                            a arquitetura ideal para o seu sistema.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-3.5 justify-center">
+                            <a href="https://wa.me/5569993190807?text=Quero%20desenvolver%20um%20software%20personalizado%20com%20a%20OrionX!"
+                                target="_blank" rel="noopener noreferrer" data-location="saas_cta"
+                                data-label="Desenvolver Meu Software"
+                                class="bg-slate-950 text-white font-display font-bold px-7 py-3.5 rounded-xl hover:bg-black hover:-translate-y-0.5 transition-all uppercase tracking-wide text-xs md:text-[13px] shadow-xl inline-flex items-center justify-center gap-2">
+                                Desenvolver Meu Software
+                                <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_right_alt</span>
+                            </a>
+                            <a href="index.html"
+                                class="bg-white/15 backdrop-blur-md border border-white/40 text-white font-display font-bold px-7 py-3.5 rounded-xl hover:bg-white hover:text-slate-950 transition-all uppercase tracking-wide text-xs md:text-[13px] inline-flex items-center justify-center">
+                                Voltar à Página Principal
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Project Details Modal -->
+    <div id="project-modal"
+        class="modal-overlay fixed inset-0 z-[100] flex items-center justify-center p-4 md:p-8 bg-black/85 backdrop-blur-md"
+        role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div
+            class="modal-content bg-slate-950 border border-white/15 w-full max-w-5xl max-h-[90vh] overflow-hidden flex flex-col rounded-3xl relative shadow-2xl">
+            <button type="button" onclick="closeModal()" aria-label="Fechar detalhes"
+                class="absolute top-5 right-5 z-50 w-10 h-10 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-white hover:bg-primary transition-colors cursor-pointer">
                 <span class="material-symbols-outlined">close</span>
             </button>
 
             <div class="flex flex-col md:flex-row h-full overflow-y-auto custom-scrollbar">
-                <!-- Gallery Section -->
-                <div class="w-full md:w-3/5 bg-black/40 p-6 md:p-10 border-b md:border-b-0 md:border-r border-white/10">
-                    <div id="modal-gallery" class="space-y-6">
-                        <!-- Imagens injetadas via JS -->
-                    </div>
+                <!-- Gallery -->
+                <div class="w-full md:w-3/5 bg-black/50 p-6 md:p-8 border-b md:border-b-0 md:border-r border-white/10">
+                    <p class="font-accent text-[11px] font-bold uppercase tracking-widest text-slate-400 mb-4">
+                        Clique em qualquer imagem para ampliar com zoom
+                    </p>
+                    <div id="modal-gallery" class="space-y-4"></div>
                 </div>
 
-                <!-- Content Section -->
-                <div class="w-full md:w-2/5 p-8 md:p-12 flex flex-col">
-                    <div class="mb-4">
-                        <span id="modal-tag" class="text-[10px] font-mono text-primary border border-primary/30 bg-primary/10 px-2 py-0.5 rounded uppercase tracking-widest">CATEGORIA</span>
+                <!-- Details -->
+                <div class="w-full md:w-2/5 p-6 md:p-9 flex flex-col text-white">
+                    <div class="mb-3">
+                        <span id="modal-tag"
+                            class="text-[10px] font-accent font-bold text-orange-300 border border-primary/30 bg-primary/15 px-3 py-1 rounded-full uppercase tracking-wider">CATEGORIA</span>
                     </div>
-                    <h3 id="modal-title" class="font-display font-black text-3xl text-white uppercase mb-6 leading-tight tracking-tighter">TÍTULO DO PROJETO</h3>
-                    
-                    <div class="space-y-6">
+                    <h3 id="modal-title"
+                        class="font-display font-black text-2xl md:text-3xl text-white uppercase mb-5 leading-tight">
+                        TÍTULO DO PROJETO</h3>
+
+                    <div class="space-y-5">
                         <div>
-                            <h4 class="font-display font-bold text-xs uppercase text-primary tracking-widest mb-3">Sobre o Projeto</h4>
-                            <p id="modal-desc" class="font-body text-slate-400 text-sm leading-relaxed font-light">Descrição principal...</p>
+                            <h4 class="font-accent font-bold text-[11px] uppercase text-orange-400 tracking-widest mb-2">
+                                Resumo</h4>
+                            <p id="modal-desc" class="font-body text-slate-300 text-sm leading-relaxed"></p>
                         </div>
-                        
-                        <div class="p-6 rounded-2xl bg-white/5 border border-white/5">
-                            <h4 class="font-display font-bold text-xs uppercase text-slate-300 tracking-widest mb-4 flex items-center gap-2">
-                                <span class="material-symbols-outlined text-primary text-sm">verified_user</span> 
-                                Especificações Técnicas
+
+                        <div class="p-5 rounded-2xl bg-white/5 border border-white/10">
+                            <h4
+                                class="font-accent font-bold text-[11px] uppercase text-slate-200 tracking-widest mb-2.5 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary text-base">verified_user</span>
+                                Detalhes Técnicos
                             </h4>
-                            <p id="modal-tech" class="font-body text-slate-400 text-xs leading-relaxed italic">Detalhes internos...</p>
+                            <p id="modal-tech" class="font-body text-slate-300 text-xs leading-relaxed"></p>
                         </div>
                     </div>
 
-                    <div class="mt-auto pt-10">
-                        <a href="https://wa.me/5569993190807?text=Gostaria%20de%20saber%20mais%20sobre%20solu%C3%A7%C3%B5es%20SaaS%20personalizadas." target="_blank" rel="noopener noreferrer"
-                           class="w-full bg-primary text-white font-display font-bold py-4 rounded-xl hover:scale-105 transition-all text-center uppercase tracking-widest text-xs flex items-center justify-center gap-2 shadow-[0_0_30px_rgba(255,87,0,0.3)]">
-                            <span class="material-symbols-outlined text-sm">rocket_launch</span>
-                            Quero um projeto assim
+                    <div class="mt-auto pt-8">
+                        <a href="https://wa.me/5569993190807?text=Gostaria%20de%20saber%20mais%20sobre%20solu%C3%A7%C3%B5es%20SaaS%20personalizadas%20da%20OrionX."
+                            target="_blank" rel="noopener noreferrer" data-location="saas_modal"
+                            data-label="Quero um projeto assim"
+                            class="w-full bg-primary hover:bg-orange-500 text-white font-display font-bold py-3.5 rounded-xl transition-colors text-center uppercase tracking-wider text-xs inline-flex items-center justify-center gap-2 shadow-lg shadow-primary/30">
+                            Quero um Projeto Assim
+                            <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_right_alt</span>
                         </a>
                     </div>
                 </div>
@@ -557,49 +748,207 @@
         </div>
     </div>
 
+    <!-- Lightbox Zoom Viewer -->
+    <div id="img-lightbox"
+        class="lightbox-overlay fixed inset-0 z-[200] flex items-center justify-center bg-black/95 backdrop-blur-md">
+        <button type="button" onclick="closeLightbox()" aria-label="Fechar zoom"
+            class="absolute top-6 right-6 z-[210] w-11 h-11 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-white hover:bg-primary transition-colors cursor-pointer">
+            <span class="material-symbols-outlined text-2xl">close</span>
+        </button>
+        <div class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[210] flex gap-2">
+            <button type="button" onclick="zoomIn()" title="Aproximar"
+                class="w-11 h-11 rounded-full bg-white/10 border border-white/20 text-white hover:bg-primary flex items-center justify-center backdrop-blur-md transition-colors cursor-pointer">
+                <span class="material-symbols-outlined">add</span>
+            </button>
+            <button type="button" onclick="resetZoom()" title="Resetar zoom"
+                class="w-11 h-11 rounded-full bg-white/10 border border-white/20 text-white hover:bg-primary flex items-center justify-center backdrop-blur-md transition-colors cursor-pointer">
+                <span class="material-symbols-outlined">fit_screen</span>
+            </button>
+            <button type="button" onclick="zoomOut()" title="Afastar"
+                class="w-11 h-11 rounded-full bg-white/10 border border-white/20 text-white hover:bg-primary flex items-center justify-center backdrop-blur-md transition-colors cursor-pointer">
+                <span class="material-symbols-outlined">remove</span>
+            </button>
+        </div>
+        <div id="lightbox-img-wrap" class="lightbox-img-wrap">
+            <img loading="lazy" decoding="async" id="lightbox-img" src="" alt="Visualização ampliada">
+        </div>
+    </div>
+
+    <!-- Footer (Same official standard as Home) -->
+    <footer class="bg-slate-950 pt-14 md:pt-20 pb-8 md:pb-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 text-center md:text-left">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 md:gap-12 mb-12 md:mb-14">
+                <div>
+                    <div class="flex items-center justify-center md:justify-start mb-5">
+                        <img src="imagens/OrionX_Logotipo_laranja_R.webp" alt="Logotipo OrionX®" width="200"
+                            height="36" loading="lazy" decoding="async" class="h-9 w-auto">
+                    </div>
+                    <p class="text-slate-400 font-body text-sm leading-relaxed max-w-xs mx-auto md:mx-0">Engenharia de
+                        software sob medida, agentes autônomos de IA e <span class="text-orange-400 font-semibold">páginas
+                            de alta conversão</span>.</p>
+                </div>
+                <div>
+                    <h3
+                        class="font-display font-bold text-xs uppercase tracking-widest text-white mb-5 border-b border-primary/30 pb-2 w-fit mx-auto md:mx-0">
+                        Soluções</h3>
+                    <ul class="space-y-3 text-slate-400 font-accent text-xs font-bold uppercase tracking-wider">
+                        <li><a class="hover:text-orange-400 transition-colors"
+                                href="plataformas-escalaveis.html">Plataformas e SaaS</a></li>
+                        <li><a class="hover:text-orange-400 transition-colors" href="agentes-autonomos.html">Agentes de
+                                IA</a></li>
+                        <li><a class="hover:text-orange-400 transition-colors"
+                                href="engenharia-de-conversao.html">Landing Pages e CRO</a></li>
+                        <li><a class="hover:text-orange-400 transition-colors" href="index.html">Página Principal</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3
+                        class="font-display font-bold text-xs uppercase tracking-widest text-white mb-5 border-b border-primary/30 pb-2 w-fit mx-auto md:mx-0">
+                        Contato</h3>
+                    <ul class="space-y-3 text-slate-400 font-body text-sm">
+                        <li><a href="mailto:suporte@orionxbrasil.com"
+                                class="hover:text-orange-400 transition-colors">suporte@orionxbrasil.com</a></li>
+                        <li>
+                            <a href="https://wa.me/5569993190807?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20OrionX."
+                                target="_blank" rel="noopener noreferrer" data-location="footer_contact"
+                                data-label="WhatsApp Principal"
+                                class="hover:text-orange-400 transition-colors inline-flex items-center gap-2">
+                                <span>(69) 99319-0807</span>
+                                <span
+                                    class="text-[10px] font-accent font-bold uppercase tracking-wider bg-primary/15 text-orange-400 border border-primary/30 px-2 py-0.5 rounded-full">Principal</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/5511915009783?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20OrionX."
+                                target="_blank" rel="noopener noreferrer" data-location="footer_contact"
+                                data-label="WhatsApp Direto"
+                                class="hover:text-orange-400 transition-colors inline-flex items-center gap-2">
+                                <span>(11) 91500-9783</span>
+                                <span
+                                    class="text-[10px] font-accent font-bold uppercase tracking-wider bg-white/5 text-slate-300 border border-white/15 px-2 py-0.5 rounded-full">Direto</span>
+                            </a>
+                        </li>
+                        <li class="text-slate-500 text-xs pt-1">CNPJ: 58.241.893/0001-47</li>
+                        <li>Atendimento em todo o Brasil</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3
+                        class="font-display font-bold text-xs uppercase tracking-widest text-white mb-5 border-b border-primary/30 pb-2 w-fit mx-auto md:mx-0">
+                        Siga-nos</h3>
+                    <div class="flex gap-3 justify-center md:justify-start">
+                        <a href="https://wa.me/5569993190807?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20OrionX."
+                            target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp da OrionX"
+                            data-location="footer" data-label="WhatsApp Footer"
+                            class="bg-white/5 border border-white/10 hover:bg-primary hover:border-primary p-3 rounded-xl text-orange-400 hover:text-white transition-all inline-flex items-center justify-center w-11 h-11">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.75 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.14.1-1.84-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .39 0 .56.01.18.01.42-.07.66.5.24.59.83 2.03.9 2.18.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.96.3.15.5.22.57.35.07.12.07.72-.17 1.4z" />
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/orionx_br/" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram da OrionX" data-track="outbound_link_clicked" data-location="footer"
+                            data-label="Instagram"
+                            class="bg-white/5 border border-white/10 hover:bg-primary hover:border-primary p-3 rounded-xl text-orange-400 hover:text-white transition-all inline-flex items-center justify-center w-11 h-11">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.22.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.05.41 2.22.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.22-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.05.36-2.22.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.22-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.05-.41-2.22-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.22.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.05-.36 2.22-.41 1.27-.06 1.65-.07 4.85-.07zM12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.87 5.87 0 0 0-2.12 1.39A5.87 5.87 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.39 2.12a5.87 5.87 0 0 0 2.12 1.39c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.87 5.87 0 0 0 2.12-1.39 5.87 5.87 0 0 0 1.39-2.12c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.87 5.87 0 0 0-1.39-2.12A5.87 5.87 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex flex-col md:flex-row items-center gap-4 text-center md:text-left">
+                    <img src="imagens/OrionX_Logotipo_laranja_R.webp" alt="OrionX®" width="112" height="20"
+                        loading="lazy" decoding="async" class="h-5 w-auto opacity-85">
+                    <p class="text-slate-400 text-[11px] font-accent tracking-widest uppercase">
+                        © 2026 OrionX® • CNPJ 58.241.893/0001-47 • Todos os direitos reservados.
+                    </p>
+                </div>
+                <div class="flex gap-6 text-[11px] font-accent font-bold uppercase tracking-widest text-slate-400">
+                    <a class="hover:text-orange-400 transition-colors" href="legal/termos.html">Termos de Uso</a>
+                    <span class="opacity-25" aria-hidden="true">|</span>
+                    <a class="hover:text-orange-400 transition-colors" href="legal/privacidade.html">Privacidade</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Catalog Filter, Modal & Lightbox Logic -->
     <script>
+        // Filter buttons
+        (function () {
+            const filterBtns = document.querySelectorAll('[data-cat-filter]');
+            const cards = document.querySelectorAll('#catalog-grid [data-cat-status]');
+            filterBtns.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    const filter = btn.getAttribute('data-cat-filter');
+                    filterBtns.forEach(function (b) {
+                        const active = b === btn;
+                        b.setAttribute('aria-selected', active ? 'true' : 'false');
+                        b.classList.toggle('bg-slate-950', active);
+                        b.classList.toggle('text-white', active);
+                        b.classList.toggle('text-slate-600', !active);
+                    });
+                    cards.forEach(function (card) {
+                        const match = filter === 'all' || card.getAttribute('data-cat-status') === filter;
+                        card.classList.toggle('hidden', !match);
+                    });
+                });
+            });
+        })();
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const btn = document.getElementById('mobile-menu-btn');
+            const isHidden = menu.classList.contains('hidden');
+            menu.classList.toggle('hidden', !isHidden);
+            btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        }
+
         const projectData = {
-            'contabilidade': {
-                tag: 'ERP / Contabilidade',
+            contabilidade: {
+                tag: 'ERP e Contabilidade',
                 title: 'SaaS de Contabilidade',
-                desc: 'Solução desenvolvida para operação em larga escala onde é possível organizar a contabilidade de PF e PJ, podendo adicionar mais de 1 empresa, gerindo assinaturas, fluxos e emissão complexa de dados.',
-                tech: 'Utilizando banco de dados robusto, segurança da LGPD, opção para adicionar banco, cartão de crédito, dívidas, e dashboards de resultados por PJ ou PF. Possibilidade de criar mais de 1 bloco para quem precisa gerir mais de 1 empresa, conexão com Open Finance, configurações de membros para acesso à mesma dashboard e admin, tudo configurado de forma personalizada com hospedagem para larga escala e segurança total.',
+                desc: 'Solução desenvolvida para operação em larga escala onde é possível organizar a contabilidade de PF e PJ, adicionar múltiplas empresas, gerir assinaturas e consolidar indicadores financeiros.',
+                tech: 'Banco de dados robusto, conformidade com LGPD, controle de contas bancárias, cartões e dívidas, dashboards por PJ ou PF, conexão com Open Finance, gestão de permissões para membros e hospedagem preparada para alta escala.',
                 images: [
-                    'dasboards/Captura de tela 2026-03-31 083414.png',
-                    'dasboards/Captura de tela 2026-03-31 083433.png'
+                    'dasboards/Captura de tela 2026-03-31 083414.webp',
+                    'dasboards/Captura de tela 2026-03-31 083433.webp'
                 ]
             },
-            'assinatura': {
-                tag: 'Assinatura / Clube',
+            assinatura: {
+                tag: 'Assinatura e Clube',
                 title: 'SaaS de Assinatura',
-                desc: 'Clube de benefícios com dashboard completa, gestão de funcionários, financeiro e checkout integrado à página.',
-                tech: 'Contém funcionalidades e configurações para ADM, funcionário e cliente. Cartão especial com acesso para o cliente acompanhar assinatura ou gerar cartão em PDF. Gestão de clientes pelo funcionário com acompanhamento automatizado e sistema de integração com o WhatsApp.',
+                desc: 'Clube de benefícios com dashboard completa, gestão de funcionários, controle financeiro e checkout integrado diretamente à página.',
+                tech: 'Perfis separados para administrador, funcionário e cliente. Cartão digital com geração em PDF para o assinante, gestão automatizada de clientes pela equipe e integração direta com o WhatsApp.',
                 images: [
-                    'dasboards/Captura de tela 2026-03-31 085329.png',
-                    'dasboards/Captura de tela 2026-03-31 085430.png'
+                    'dasboards/Captura de tela 2026-03-31 085329.webp',
+                    'dasboards/Captura de tela 2026-03-31 085430.webp'
                 ]
             },
-            'lotes': {
-                tag: 'Real Estate / Automação',
+            lotes: {
+                tag: 'Imobiliário e Automação',
                 title: 'SaaS Gestão de Lotes',
-                desc: 'Automação de reservas para imobiliárias e incorporadoras, com integração no WhatsApp e confirmação de reservas e pagamento.',
-                tech: 'Composto por vários empreendimentos, gestão dos lotes de forma automatizada com disparo de mensagem para o cliente no WhatsApp e confirmação de pagamento via comprovante. Acompanhamento das vendas e área de ADM, funcionário e cliente.',
+                desc: 'Automação de reservas para imobiliárias e incorporadoras, com integração no WhatsApp e confirmação de reservas e pagamentos.',
+                tech: 'Suporte a múltiplos empreendimentos, gestão automatizada de lotes com disparo de mensagens no WhatsApp, validação de comprovantes de pagamento e áreas dedicadas para administrador, equipe e cliente.',
                 images: [
-                    'dasboards/Captura de tela 2026-03-31 091247.png',
-                    'dasboards/Captura de tela 2026-03-31 091310.png',
-                    'dasboards/Captura de tela 2026-04-04 174815.png',
-                    'dasboards/Captura de tela 2026-04-04 175103.png'
+                    'dasboards/Captura de tela 2026-03-31 091247.webp',
+                    'dasboards/Captura de tela 2026-03-31 091310.webp',
+                    'dasboards/Captura de tela 2026-04-04 174815.webp',
+                    'dasboards/Captura de tela 2026-04-04 175103.webp'
                 ]
             },
-            'afiliados': {
-                tag: 'Afiliados / Métricas',
+            afiliados: {
+                tag: 'Afiliados e Métricas',
                 title: 'SaaS Gestão de Afiliados',
-                desc: 'Composto por várias etapas desde a organização de contatos, métricas do site, checkout integrado com API do banco ASAAS, automação no atendimento e gestão de afiliados.',
-                tech: 'Organizado por várias tabelas e automações por lógica, gerenciado por etapas como gestão para o funcionário, checkouts integrados e acompanhamento de vendas por assinatura. Métricas de site e vendas recorrentes, acompanhamento do trabalho dos funcionários e organização completa em um único lugar para melhor gestão e maiores resultados.',
+                desc: 'Plataforma completa cobrindo organização de contatos, métricas de conversão, checkout integrado à API do banco ASAAS, automação de atendimento e gestão de afiliados.',
+                tech: 'Fluxos automatizados por etapa para a equipe comercial, checkouts recorrentes integrados ao ASAAS, acompanhamento de vendas por assinatura e consolidação de métricas em painel único.',
                 images: [
-                    'dasboards/Captura de tela 2026-04-04 155353.png',
-                    'dasboards/Captura de tela 2026-04-04 155409.png',
-                    'dasboards/Captura de tela 2026-04-04 155450.png'
+                    'dasboards/Captura de tela 2026-04-04 155353.webp',
+                    'dasboards/Captura de tela 2026-04-04 155409.webp',
+                    'dasboards/Captura de tela 2026-04-04 155450.webp'
                 ]
             }
         };
@@ -615,12 +964,12 @@
 
             const gallery = document.getElementById('modal-gallery');
             gallery.innerHTML = '';
-            data.images.forEach(imgSrc => {
+            data.images.forEach(function (imgSrc) {
                 const img = document.createElement('img');
                 img.src = imgSrc;
-                img.className = 'w-full h-auto rounded-2xl border border-white/10 shadow-2xl cursor-zoom-in hover:opacity-90 transition-opacity';
+                img.className = 'w-full h-auto rounded-2xl border border-white/10 shadow-xl cursor-zoom-in hover:opacity-90 transition-opacity';
                 img.alt = data.title;
-                img.onclick = function() { openLightbox(this.src); };
+                img.onclick = function () { openLightbox(this.src); };
                 gallery.appendChild(img);
             });
 
@@ -633,196 +982,73 @@
             document.body.style.overflow = '';
         }
 
-        // Fechar ao clicar no overlay (fora do conteúdo)
-        document.getElementById('project-modal').addEventListener('click', function(e) {
+        document.getElementById('project-modal').addEventListener('click', function (e) {
             if (e.target === this) closeModal();
         });
-    </script>
 
-    <!-- Lightbox Zoom Viewer -->
-    <div id="img-lightbox" class="lightbox-overlay fixed inset-0 z-[200] flex items-center justify-center bg-black/95 backdrop-blur-md">
-        <button onclick="closeLightbox()" class="absolute top-6 right-6 z-[210] w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white hover:bg-primary transition-all">
-            <span class="material-symbols-outlined text-2xl">close</span>
-        </button>
-        <div class="zoom-controls">
-            <button onclick="zoomIn()" title="Zoom In"><span class="material-symbols-outlined">add</span></button>
-            <button onclick="resetZoom()" title="Resetar"><span class="material-symbols-outlined">fit_screen</span></button>
-            <button onclick="zoomOut()" title="Zoom Out"><span class="material-symbols-outlined">remove</span></button>
-        </div>
-        <div id="lightbox-img-wrap" class="lightbox-img-wrap">
-            <img loading="lazy" decoding="async" id="lightbox-img" src="" alt="Zoom View">
-        </div>
-    </div>
-
-    <script>
-        let currentZoom = 1;
-        let isDragging = false;
-        let startX, startY, translateX = 0, translateY = 0;
+        // Lightbox Zoom
+        let currentZoom = 1, isDragging = false, startX = 0, startY = 0, translateX = 0, translateY = 0;
 
         function openLightbox(src) {
-            currentZoom = 1;
-            translateX = 0;
-            translateY = 0;
+            currentZoom = 1; translateX = 0; translateY = 0;
             const img = document.getElementById('lightbox-img');
             img.src = src;
             img.style.transform = 'scale(1)';
             document.getElementById('img-lightbox').classList.add('active');
-
-            // Forçar landscape no mobile
-            try {
-                if (screen.orientation && screen.orientation.lock) {
-                    screen.orientation.lock('landscape').catch(function(){});
-                }
-            } catch(e) {}
         }
 
         function closeLightbox() {
             document.getElementById('img-lightbox').classList.remove('active');
-            // Liberar orientação
-            try {
-                if (screen.orientation && screen.orientation.unlock) {
-                    screen.orientation.unlock();
-                }
-            } catch(e) {}
         }
 
-        function zoomIn() {
-            currentZoom = Math.min(currentZoom + 0.3, 5);
-            clampAndApply();
-        }
-
-        function zoomOut() {
-            currentZoom = Math.max(currentZoom - 0.3, 1);
-            clampAndApply();
-        }
-
-        function resetZoom() {
-            currentZoom = 1;
-            translateX = 0;
-            translateY = 0;
-            clampAndApply();
-        }
-
-        function getClampedTranslate() {
-            const img = document.getElementById('lightbox-img');
-            const rect = img.getBoundingClientRect();
-            const imgW = img.naturalWidth || rect.width;
-            const imgH = img.naturalHeight || rect.height;
-            
-            // Tamanho renderizado base (sem zoom)
-            const baseW = rect.width / currentZoom;
-            const baseH = rect.height / currentZoom;
-            
-            // Quanto a imagem excede a viewport com zoom
-            const scaledW = baseW * currentZoom;
-            const scaledH = baseH * currentZoom;
-            const viewW = window.innerWidth;
-            const viewH = window.innerHeight;
-
-            let maxX = Math.max(0, (scaledW - viewW) / 2 / currentZoom);
-            let maxY = Math.max(0, (scaledH - viewH) / 2 / currentZoom);
-
-            return {
-                x: Math.max(-maxX, Math.min(maxX, translateX)),
-                y: Math.max(-maxY, Math.min(maxY, translateY))
-            };
-        }
+        function zoomIn() { currentZoom = Math.min(currentZoom + 0.3, 5); clampAndApply(); }
+        function zoomOut() { currentZoom = Math.max(currentZoom - 0.3, 1); clampAndApply(); }
+        function resetZoom() { currentZoom = 1; translateX = 0; translateY = 0; clampAndApply(); }
 
         function clampAndApply() {
-            const clamped = getClampedTranslate();
-            translateX = clamped.x;
-            translateY = clamped.y;
             const img = document.getElementById('lightbox-img');
+            const rect = img.getBoundingClientRect();
+            const maxX = Math.max(0, (rect.width - window.innerWidth) / 2 / currentZoom);
+            const maxY = Math.max(0, (rect.height - window.innerHeight) / 2 / currentZoom);
+            translateX = Math.max(-maxX, Math.min(maxX, translateX));
+            translateY = Math.max(-maxY, Math.min(maxY, translateY));
             img.style.transform = `scale(${currentZoom}) translate(${translateX / currentZoom}px, ${translateY / currentZoom}px)`;
         }
 
-        // Scroll wheel zoom
-        document.getElementById('img-lightbox').addEventListener('wheel', function(e) {
+        document.getElementById('img-lightbox').addEventListener('wheel', function (e) {
             e.preventDefault();
-            if (e.deltaY < 0) zoomIn();
-            else zoomOut();
+            if (e.deltaY < 0) zoomIn(); else zoomOut();
         }, { passive: false });
 
-        // Click overlay to close
-        document.getElementById('img-lightbox').addEventListener('click', function(e) {
+        document.getElementById('img-lightbox').addEventListener('click', function (e) {
             if (e.target === this) closeLightbox();
         });
 
-        // Drag to pan (Mouse)
         const wrap = document.getElementById('lightbox-img-wrap');
-        wrap.addEventListener('mousedown', function(e) {
+        wrap.addEventListener('mousedown', function (e) {
             if (currentZoom <= 1) return;
-            isDragging = true;
-            startX = e.clientX - translateX;
-            startY = e.clientY - translateY;
-            wrap.classList.add('dragging');
-            e.preventDefault();
+            isDragging = true; startX = e.clientX - translateX; startY = e.clientY - translateY;
+            wrap.classList.add('dragging'); e.preventDefault();
         });
-        document.addEventListener('mousemove', function(e) {
+        document.addEventListener('mousemove', function (e) {
             if (!isDragging) return;
-            translateX = e.clientX - startX;
-            translateY = e.clientY - startY;
+            translateX = e.clientX - startX; translateY = e.clientY - startY;
             clampAndApply();
         });
-        document.addEventListener('mouseup', function() {
-            isDragging = false;
-            wrap.classList.remove('dragging');
+        document.addEventListener('mouseup', function () {
+            isDragging = false; wrap.classList.remove('dragging');
         });
 
-        // Touch drag to pan (Mobile)
-        let lastTouchDist = 0;
-        wrap.addEventListener('touchstart', function(e) {
-            if (e.touches.length === 2) {
-                lastTouchDist = Math.hypot(
-                    e.touches[0].clientX - e.touches[1].clientX,
-                    e.touches[0].clientY - e.touches[1].clientY
-                );
-                e.preventDefault();
-                return;
-            }
-            if (currentZoom <= 1) return;
-            isDragging = true;
-            startX = e.touches[0].clientX - translateX;
-            startY = e.touches[0].clientY - translateY;
-            wrap.classList.add('dragging');
-            e.preventDefault();
-        }, { passive: false });
-
-        wrap.addEventListener('touchmove', function(e) {
-            if (e.touches.length === 2) {
-                const dist = Math.hypot(
-                    e.touches[0].clientX - e.touches[1].clientX,
-                    e.touches[0].clientY - e.touches[1].clientY
-                );
-                if (lastTouchDist > 0) {
-                    const delta = dist - lastTouchDist;
-                    if (delta > 2) { zoomIn(); }
-                    else if (delta < -2) { zoomOut(); }
-                }
-                lastTouchDist = dist;
-                e.preventDefault();
-                return;
-            }
-            if (!isDragging) return;
-            translateX = e.touches[0].clientX - startX;
-            translateY = e.touches[0].clientY - startY;
-            clampAndApply();
-            e.preventDefault();
-        }, { passive: false });
-
-        wrap.addEventListener('touchend', function(e) {
-            isDragging = false;
-            lastTouchDist = 0;
-            wrap.classList.remove('dragging');
-        });
-
-        // Escape to close lightbox
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape' && document.getElementById('img-lightbox').classList.contains('active')) {
-                closeLightbox();
-            }
+        document.addEventListener('keydown', function (e) {
+            if (e.key !== 'Escape') return;
+            if (document.getElementById('img-lightbox').classList.contains('active')) closeLightbox();
+            else if (document.getElementById('project-modal').classList.contains('active')) closeModal();
         });
     </script>
+
+    <!-- GSAP + ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
     <script src="script.js" defer></script>
 </body>
 

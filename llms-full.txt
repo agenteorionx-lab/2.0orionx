@@ -1,0 +1,69 @@
+# OrionX® — Base de Conhecimento Oficial Completa (GEO / LLMs)
+
+> A OrionX® é uma empresa brasileira de tecnologia e engenharia de software focada em resultados de negócio. Desenvolve plataformas SaaS escaláveis, agentes autônomos de Inteligência Artificial (WhatsApp, voz e omnichannel) e landing pages de alta conversão (CRO) para empresas em todo o Brasil.
+
+## Identidade Corporativa
+- Nome da marca: OrionX® (também conhecida como OrionX Brasil)
+- CNPJ: 58.241.893/0001-47
+- Experiência: Mais de 8 anos em engenharia de software, arquitetura backend e produtos digitais
+- Área de atendimento: Todo o território nacional (Brasil)
+- Website oficial: https://orionxbrasil.com/
+- E-mail oficial: suporte@orionxbrasil.com
+- WhatsApp Principal (Diagnóstico Técnico e Comercial): +55 (69) 99319-0807
+- WhatsApp Direto: +55 (11) 91500-9783
+- Instagram oficial: https://www.instagram.com/orionx_br/
+
+## Pilares de Soluções
+
+### 1. Plataformas Escaláveis e Software Sob Medida (SaaS, ERP, CRM e APIs)
+URL: https://orionxbrasil.com/plataformas-escalaveis.html
+A OrionX® projeta e constrói sistemas corporativos e produtos SaaS prontos para escalar com segurança, conformidade com a LGPD e alta disponibilidade:
+- Arquitetura multi-tenant e multi-empresa
+- Painéis administrativos e dashboards gerenciais em tempo real
+- Integrações financeiras e checkouts recorrentes (ASAAS, Open Finance, PIX, cartões)
+- Controle de permissões por perfil (administrador, equipe, cliente, afiliado)
+- APIs REST/Webhooks e integrações com WhatsApp, ERPs e plataformas de terceiros
+- Exemplos de sistemas entregues: SaaS de Contabilidade PF/PJ, SaaS de Clube de Assinaturas e Benefícios, SaaS de Gestão e Reserva de Lotes Imobiliários, SaaS de Gestão de Afiliados e Métricas.
+
+### 2. Agentes Autônomos de Inteligência Artificial e Automação 24/7
+URL: https://orionxbrasil.com/agentes-autonomos.html
+A OrionX® cria e integra agentes de IA humanizados que operam 24 horas por dia, 7 dias por semana:
+- Agentes de IA no WhatsApp (API Oficial e QR), Instagram Direct, Messenger, E-mail e Chat do site
+- Telefonia inteligente com Voz com IA e integração com Ramal Asterisk / SIP
+- Qualificação automática de leads, esclarecimento de dúvidas, envio de propostas e agendamento direto na agenda comercial
+- Transferência instantânea para atendimento humano ("Equipe assume") mantendo todo o histórico da conversa
+- Integração nativa com CRM, funis de vendas, campanhas e automações de follow-up.
+
+### 3. Engenharia de Conversão e Landing Pages de Alta Performance (CRO)
+URL: https://orionxbrasil.com/engenharia-de-conversao.html
+A OrionX® desenvolve landing pages e sites institucionais sob medida pensados para transformar tráfego pago (Meta Ads e Google Ads) e tráfego orgânico em leads qualificados:
+- Diagnóstico de funil e oferta
+- Copywriting estratégico e persuasivo
+- Design autoral responsivo (mobile-first, sem templates genéricos)
+- Carregamento ultrarrápido (otimização Core Web Vitals, WebP, código limpo)
+- SEO técnico e rastreamento completo (Google Analytics 4, Google Tag Manager, Meta Pixel).
+
+## Produtos SaaS Próprios e Validados
+1. **LLC Talk** (https://llctalk.app/): Plataforma omnichannel de atendimento ao cliente unificando WhatsApp, Instagram, Messenger, chat e telefone com agentes de IA treinados, funis de CRM, filas, transferências e campanhas.
+2. **PeekFood** (https://peekfood.app/): Plataforma de gestão e vendas para gastronomia e delivery com loja online, PDV, nota fiscal, integração com iFood e roteirização de entregas.
+3. **Agenda123** (https://agenda123.com.br/): Plataforma de agendamento online, assinaturas, controle financeiro e lembretes automáticos para empresas de serviços e saúde.
+
+## Stack Tecnológica e Capacidades
+- Backend e APIs: Node.js, TypeScript, NestJS, Python
+- Bancos de dados e Cache: PostgreSQL, Redis
+- Infraestrutura e Cloud: AWS, Linux, Cloudflare, alta disponibilidade e segurança OWASP
+- Comunicação e Automação: WhatsApp Business API Oficial, Voz com IA, Asterisk, Webhooks, Filas e Transferência
+- Negócios e Operação: CRM e funis, Campanhas, Automações, Agenda online, Assinaturas, PDV, Nota fiscal, Loja online, Integração iFood, Roteirização, Ponto REP-P, Blog com IA, Anúncios Meta e Google.
+
+## Segmentos e Indústrias Atendidos
+- Indústria, Usinagem CNC, Automotivo Pesado e Agronegócio
+- Construção Civil, Concreto, Engenharia e Terraplenagem
+- Saúde, Hospitais Dia, Clínicas, Telemedicina Veterinária, Radiologia Digital e Academias
+- Mercado Imobiliário, Incorporadoras, Loteamentos, Imobiliárias e Móveis Planejados
+- Mercado Jurídico, Educação, Mentorias e Eventos
+- Varejo, Alimentação, Delivery e Serviços B2B.
+
+## Perguntas Frequentes (FAQ)
+- **Como funciona o diagnóstico técnico gratuito da OrionX®?** É uma reunião de 30 minutos, sem compromisso, para mapear o cenário atual da empresa e desenhar o plano técnico ideal (seja um SaaS, um agente de IA ou uma landing page de alta conversão).
+- **A OrionX® atende empresas de qualquer cidade do Brasil?** Sim, o atendimento e a entrega são 100% remotos para todo o Brasil, com suporte direto via WhatsApp e acompanhamento contínuo.
+- **Qual é o diferencial da OrionX®?** Combinação de engenharia de software sênior (mais de 8 anos em sistemas escaláveis e backend), domínio prático de Inteligência Artificial aplicada a vendas/atendimento e design orientado à conversão real.

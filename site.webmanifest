@@ -1,0 +1,23 @@
+{
+  "name": "OrionX® — Engenharia de Software, Agentes de IA e Conversão",
+  "short_name": "OrionX®",
+  "description": "Plataformas SaaS escaláveis, agentes autônomos de IA 24/7 e landing pages de alta conversão sob medida.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07080C",
+  "theme_color": "#FF5700",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "imagens/OrionX_Logotipo_laranja_R.png",
+      "sizes": "1262x225",
+      "type": "image/png"
+    }
+  ]
+}

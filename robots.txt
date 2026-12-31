@@ -1,5 +1,9 @@
+# OrionX® - robots.txt otimizado para Google, buscadores e motores de IA (GEO)
+
 User-agent: *
 Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
 Disallow: /clinicas/
 Disallow: /land_page/
 Disallow: /layout_teste.html
@@ -7,5 +11,51 @@ Disallow: /landpage_desktop.html
 Disallow: /apresentacao_orionx.html
 Disallow: /apresentacao_orionx.md
 Disallow: /apresentacao_orionx.pdf
+
+# Motores de busca e Assistentes de IA (acesso explícito autorizado)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
 
 Sitemap: https://orionxbrasil.com/sitemap.xml
